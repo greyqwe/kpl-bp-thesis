@@ -1,6 +1,9 @@
 {
-  "version": "KPL_BP_Defense_20261121",
+  "version": "kpl-bp-project",
   "files": {
+    "docs/media/dashboard-double-pick.png": "b9cee1e67f46966e394643a747fcd51d9d86b258cd4edd1cd10f50dbdfe0f143",
+    ".gitignore": "e7cc6a41eacd0d2f1bb5b9b774e588da6854dc1624fde008056d2a399d83523f",
+    "README.md": "58f09187d643cb89342bfbe5ad9800587ab7c58d8fbd54c3cfd0355d32b8e6dd",
     "bp_dashboard_ui.py": "3ce0408a629b6bb59954a3d66b3c329f36fb68a80b207385bf4c45d084b7a0f1",
     "bp_replay_validation.py": "074779589e0cfb8d000455508d1c20bc4bbecf6d2dc9465790ed521bd2ae901e",
     "bp_server.py": "3a56946793650403e3656e1f92b8b854626c65ec02520679ba848a8d6cc578e4",
@@ -190,7 +193,6 @@
     "outputs/player-history-v8_6_r2/manifest.json": "593d983299546a12e3d516273efbcab60926c105dcf596807378c3936ef596e0",
     "outputs/player-history-v8_6_r2/observations.jsonl": "54bc11d9c64a41d18167af326b9f8ee170feea0d54f555d89b14935a4994178b",
     "outputs/prediction-context-v8_9/data.json": "77ec7069147b199aae69cc6ae6ce234864a326de4d67db47339a3183840796f8",
-    "README.md": "f85a767934d68796ba132319d4b861e65230425abe42667c7dbbd5a590e5b502",
     "requirements-bp.txt": "7f0c79b542a4b383f3ccd0a7df26c521dd4f293f56195b8f79d2b79580816c80",
     "scripts/evaluate_player_history_v8_6.py": "d08746d71cd62eb97d39b17c874ee6e7f8a0b2335d104a2c1b195efe286246b4",
     "scripts/evaluate_rolling_v8_3.py": "100d72f7c8683d11eb465aabaf6b27cf7d4d73e709fdcbf0559cee89787a0acc",
