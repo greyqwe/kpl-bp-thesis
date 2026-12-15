@@ -1,0 +1,20 @@
+{
+  "version": "role-conditional-next-action-v5",
+  "seed": 20261019,
+  "baseline_protocol": "config/benchmark_protocol_v1.json",
+  "inner_statistics_date_fraction": 0.4,
+  "inner_selection_date_fraction": 0.7,
+  "games_per_series": 1,
+  "stages": "all 17 grouped stages",
+  "role_smoothing": 12,
+  "role_global_pseudocount": 0.5,
+  "pair_smoothing": 8,
+  "stage_prior_samples": 20,
+  "kind_prior_samples": 12,
+  "iterations": 250,
+  "variants": ["baseline", "role_only", "stage_only", "conditional_only", "combined"],
+  "selection": "training-only final date block; per pick stage, require Top1>=reference and NLL<=reference+0.02, rank by Top1 then Top8 then NLL; keep Ban baseline",
+  "evaluation": "frozen 176 historical states; inspected before, not an unseen confirmation set",
+  "double_pick": "sum both internal conditional orders into one unordered atomic action",
+  "no_outer_tuning": true
+}

@@ -1,0 +1,1190 @@
+{
+  "message": "",
+  "code": 200,
+  "request_id": "f5aba82873f68146e36c99ebcbd73411",
+  "data": {
+    "battle_id": "1054884368_26_1794659898",
+    "status": 2,
+    "win_camp": 1,
+    "game_duration": 869000,
+    "battle_seq": 5,
+    "camp1": {
+      "team_id": "10003",
+      "team_name": "北京WB",
+      "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+      "is_win": true,
+      "kill_num": 14,
+      "assist_num": 44,
+      "death_num": 6,
+      "gold": 48664,
+      "kill_big_dragon_num": 1,
+      "push_tower_num": 3,
+      "kill_dark_tyrant_num": 1,
+      "kill_tyrant_num": 0,
+      "kda": 9.6667,
+      "kill_prophet_dragon_num": 0,
+      "kill_shadow_dragon_num": 1,
+      "kill_storm_dragon_king_num": 0,
+      "team_abbreviation": "WB"
+    },
+    "camp2": {
+      "team_id": "10020",
+      "team_name": "北京JDG",
+      "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+      "is_win": false,
+      "kill_num": 6,
+      "assist_num": 16,
+      "death_num": 14,
+      "gold": 41603,
+      "kill_big_dragon_num": 0,
+      "push_tower_num": 2,
+      "kill_dark_tyrant_num": 0,
+      "kill_tyrant_num": 1,
+      "kda": 1.5714,
+      "kill_prophet_dragon_num": 1,
+      "kill_shadow_dragon_num": 0,
+      "kill_storm_dragon_king_num": 0,
+      "team_abbreviation": "JDG"
+    },
+    "battle_player_list": [
+      {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "hero_id": 518,
+        "hero_name": "马超",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg",
+        "is_lose_mvp": 0,
+        "camp": 1,
+        "participation_rate": 57.1429,
+        "is_mvp": 0,
+        "kill_num": 3,
+        "assist_num": 5,
+        "death_num": 3,
+        "gold": 10531,
+        "hurt_total": 359570,
+        "be_hurt_total": 81191,
+        "kda": 2.7,
+        "hurt_total_rate": 0.2187,
+        "be_hurt_total_rate": 0.1912,
+        "mvp_score": 8.9,
+        "actual_player_name": "北京WB.梓墨",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80109,
+          "summoner_ability_name": "疾跑",
+          "summoner_ability_rank": "LV.7解锁",
+          "summoner_ability_desc": "75秒CD：增加30%移动速度持续10秒，开启时移除自身的减速效果，且疾跑期间减少50%受到的减速效果，脱战时额外增加20%的移速",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80109.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "万刃归鞘",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/518/51830.png"
+          },
+          {
+            "skill_name": "日落孤枪",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/518/51820.png"
+          },
+          {
+            "skill_name": "萧索之刃",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/518/51810.png"
+          },
+          {
+            "skill_name": "魔影突袭",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/518/51800.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 13310,
+            "equip_name": "冰痕之握",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/13310.jpg",
+            "equip_desc_gain": "<p>+10%冷却缩减<br>+300物理防御<br>+55物理攻击</p>",
+            "equip_desc_function": "<p>唯一被动-强击：使用技能后，5秒内的下一次普攻对范围内敌人额外造成140~280（+0.4额外Ad）物理伤害，并减少15%~30%移速（远程攻击减速效果减半），持续0.5秒，该效果冷却时间1.25秒</p>"
+          },
+          {
+            "equip_id": 1137,
+            "equip_name": "暗影战斧",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1137.jpg",
+            "equip_desc_gain": "<p>+80物理攻击<br>+10%冷却缩减<br>+500最大生命</p>",
+            "equip_desc_function": "<p>唯一被动-切割：增加90~180点物理穿透</p>"
+          },
+          {
+            "equip_id": 1341,
+            "equip_name": "冰霜冲击",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1341.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+950最大生命<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>主动-冲击：在自身450范围内生成霜冻领域（持续0.75秒）：造成30%~60%减速，随后对敌人造成100~200法术伤害和冻结（持续⅔秒）<br>被动-冰甲：新增10%韧性属性，受到除压制外的硬控后获得10%生命值的护盾，持续5秒，该效果有15秒冷却时间。</p>"
+          },
+          {
+            "equip_id": 1159,
+            "equip_name": "逐风",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1159.jpg",
+            "equip_desc_gain": "<p>+50 物理攻击<br>+600最大生命<br>+30%攻击速度</p>",
+            "equip_desc_function": "<p>被动-逐风：单次技能和普攻行为命中目标，提高2%攻速、移速与伤害，持续2.5秒，最大5层，逐层掉落，持续3秒</p>"
+          },
+          {
+            "equip_id": 1124,
+            "equip_name": "陨星",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1124.jpg",
+            "equip_desc_gain": "<p>+35物理攻击<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "梓墨",
+        "player_icon": "https://smhtv-pic.tga.qq.com/3aa9665467c7d825907d09b9388cefe6.png",
+        "symbol_ids": "1512+1512+1512+1512+1512+1512+1512+1512+1520+1520+2520+2520+2520+2520+2520+2520+2520+2520+2520+2520+3509+3509+3509+3509+3509+3509+3509+3509+3509+3509",
+        "position": 6,
+        "position_desc": "对抗路",
+        "hurt_to_hero_total": 67765,
+        "be_hurt_by_hero_total": 65937,
+        "hurt_to_hero_total_rate": 0.2052,
+        "be_hurt_by_hero_total_rate": 0.1928,
+        "skin_id": 3
+      },
+      {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "hero_id": 171,
+        "hero_name": "张飞",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg",
+        "is_lose_mvp": 0,
+        "camp": 1,
+        "participation_rate": 100,
+        "is_mvp": 0,
+        "kill_num": 2,
+        "assist_num": 12,
+        "death_num": 0,
+        "gold": 7846,
+        "hurt_total": 56084,
+        "be_hurt_total": 100978,
+        "kda": 14,
+        "hurt_total_rate": 0.0341,
+        "be_hurt_total_rate": 0.2378,
+        "mvp_score": 10.2,
+        "actual_player_name": "北京WB.一笙",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 44231,
+          "summoner_ability_name": "雾行千山",
+          "summoner_ability_rank": "LV.1解锁",
+          "summoner_ability_desc": "100秒CD:朝指定方向冲刺穿越墙体，途中闪避最多15%最大生命伤害，留下雾气（持续时间3秒）造成30%减速",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/44231.png"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "守护机关",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/171/17120.png"
+          },
+          {
+            "skill_name": "狂兽血性",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/171/17130.png"
+          },
+          {
+            "skill_name": "画地为牢",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/171/17110.png"
+          },
+          {
+            "skill_name": "黑暗潜能",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/171/17100.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1724,
+            "equip_name": "近卫·救赎",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1724.jpg",
+            "equip_desc_gain": "<p>+1200生命值<br>+7.5%移速</p>",
+            "equip_desc_function": "<p>主动-救援：范围内友方英雄立即获得240~480+10%最大生命值护盾，持续4秒（CD:60秒）游走装主动技能队伍共享冷却<br>被动-守护光环：增加自身65~130物理和法术防御和(+0.6%目标额外生命)每5秒回血，对800范围友方造成50%效果<br>被动-奖赏：增加400~800最大生命值，增加25~50主攻属性（1主攻击属性=1物理攻击或2法术攻击）<br>被动-游击：每3秒增加自身6经验，每隔10秒传送一枚掉落的金币到英雄附近，增加队伍中经济最低的英雄6金币(众星峡谷中的效果保持不变) </p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1341,
+            "equip_name": "冰霜冲击",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1341.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+950最大生命<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>主动-冲击：在自身450范围内生成霜冻领域（持续0.75秒）：造成30%~60%减速，随后对敌人造成100~200法术伤害和冻结（持续⅔秒）<br>被动-冰甲：新增10%韧性属性，受到除压制外的硬控后获得10%生命值的护盾，持续5秒，该效果有15秒冷却时间。</p>"
+          },
+          {
+            "equip_id": 1332,
+            "equip_name": "霸者重装",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1332.jpg",
+            "equip_desc_gain": "<p>+1800最大生命<br>+180物理防御<br>+90法术防御</p>",
+            "equip_desc_function": "<p>被动-天命：提高4%额外生命<br>被动-复苏：每秒回复0.5%最大生命，三秒内没有受到敌方英雄或防御塔攻击时回复效果翻倍</p>"
+          },
+          {
+            "equip_id": 1312,
+            "equip_name": "布甲",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1312.jpg",
+            "equip_desc_gain": "<p>+100物理防御</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "一笙",
+        "player_icon": "https://smhtv-pic.tga.qq.com/f98bb27bdf81ce7a8cf1847521e88416.png",
+        "symbol_ids": "1512+1512+1512+1512+1512+1512+1512+1512+1512+1512+2515+2515+2515+2515+2515+2515+2515+2515+2515+2515+3509+3509+3509+3509+3509+3509+3509+3509+3509+3509",
+        "position": 4,
+        "position_desc": "游走",
+        "hurt_to_hero_total": 19073,
+        "be_hurt_by_hero_total": 82406,
+        "hurt_to_hero_total_rate": 0.0578,
+        "be_hurt_by_hero_total_rate": 0.241,
+        "skin_id": 6
+      },
+      {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "hero_id": 312,
+        "hero_name": "沈梦溪",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+        "is_lose_mvp": 0,
+        "camp": 1,
+        "participation_rate": 100,
+        "is_mvp": 1,
+        "kill_num": 6,
+        "assist_num": 8,
+        "death_num": 0,
+        "gold": 9792,
+        "hurt_total": 278906,
+        "be_hurt_total": 35512,
+        "kda": 14,
+        "hurt_total_rate": 0.1697,
+        "be_hurt_total_rate": 0.0836,
+        "mvp_score": 11.7,
+        "actual_player_name": "北京WB.听悦",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "暴躁节奏",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/312/31200.png"
+          },
+          {
+            "skill_name": "正常操作",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/312/31220.png"
+          },
+          {
+            "skill_name": "猫咪炸弹",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/312/31210.png"
+          },
+          {
+            "skill_name": "综合爆款",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/312/31230.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 12211,
+            "equip_name": "梦魇之牙",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/12211.jpg",
+            "equip_desc_gain": "<p>+220法术攻击<br>+7.5%移动速度<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>被动-重伤：普攻/技能命中敌人后降低其35%生命回复和吸血效果，持续2.5秒</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1235,
+            "equip_name": "痛苦面具",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1235.jpg",
+            "equip_desc_gain": "<p>+100法术攻击<br>+7.5%冷却缩减<br>+900最大生命</p>",
+            "equip_desc_function": "<p>被动-折磨： 技能命中后，目标在3秒内受到到4次3%当前生命的法术伤害（伤害对野怪上限为200点），持续3秒。"
+          },
+          {
+            "equip_id": 1727,
+            "equip_name": "日暮之流",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1727.jpg",
+            "equip_desc_gain": "<p>+160法术攻击<br>+500最大生命<br>+10%冷却缩减</p>",
+            "equip_desc_function": "<p>被动-净魔：对英雄造成伤害会获得20~40点法术穿透，持续4秒，该效果可叠加6层。</p>"
+          },
+          {
+            "equip_id": 1239,
+            "equip_name": "辉月",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1239.jpg",
+            "equip_desc_gain": "<p>+160法术攻击<br>+7.5%冷却缩减<br>+12%法术吸血</p>",
+            "equip_desc_function": "<p>唯一主动-月之守护：75秒CD，免疫所有效果，不能移动、攻击和使用技能，持续1.5秒</p>"
+          },
+          {
+            "equip_id": 1222,
+            "equip_name": "血族之书",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1222.jpg",
+            "equip_desc_gain": "<p>+60法术攻击<br>+12%法术吸血</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "听悦",
+        "player_icon": "https://smhtv-pic.tga.qq.com/cd3db9f736797d02d57a136187b6210d.png",
+        "symbol_ids": "1514+1514+1514+1514+1514+1514+1514+1514+1514+1514+2515+2515+2515+2515+2515+2515+2515+2515+2515+2515+3515+3515+3515+3515+3515+3515+3515+3515+3515+3515",
+        "position": 2,
+        "position_desc": "中路",
+        "hurt_to_hero_total": 91894,
+        "be_hurt_by_hero_total": 31125,
+        "hurt_to_hero_total_rate": 0.2783,
+        "be_hurt_by_hero_total_rate": 0.091,
+        "skin_id": 8
+      },
+      {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "hero_id": 157,
+        "hero_name": "不知火舞",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg",
+        "is_lose_mvp": 0,
+        "camp": 2,
+        "participation_rate": 100,
+        "is_mvp": 0,
+        "kill_num": 2,
+        "assist_num": 4,
+        "death_num": 3,
+        "gold": 6659,
+        "hurt_total": 153445,
+        "be_hurt_total": 41918,
+        "kda": 2,
+        "hurt_total_rate": 0.1248,
+        "be_hurt_total_rate": 0.1126,
+        "mvp_score": 6.3,
+        "actual_player_name": "北京JDG.清融",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "必杀·忍蜂",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/157/15730.png"
+          },
+          {
+            "skill_name": "忍蜂",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/157/15700.png"
+          },
+          {
+            "skill_name": "花蝶扇",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/157/15720.png"
+          },
+          {
+            "skill_name": "飞翔龙炎阵",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/157/15710.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 12211,
+            "equip_name": "梦魇之牙",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/12211.jpg",
+            "equip_desc_gain": "<p>+220法术攻击<br>+7.5%移动速度<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>被动-重伤：普攻/技能命中敌人后降低其35%生命回复和吸血效果，持续2.5秒</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1240,
+            "equip_name": "噬神之书",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1240.jpg",
+            "equip_desc_gain": "<p>+160法术攻击<br>+24%法术吸血<br>+750最大生命</p>",
+            "equip_desc_function": "<p>唯一被动法术转化：每2%法术吸血额外提供1%冷却缩减</p>"
+          },
+          {
+            "equip_id": 1243,
+            "equip_name": "云灵木",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1243.jpg",
+            "equip_desc_gain": "<p>+60法术攻击<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          },
+          {
+            "equip_id": 1221,
+            "equip_name": "大棒",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1221.jpg",
+            "equip_desc_gain": "<p>+120法术攻击</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "清融",
+        "player_icon": "https://smhtv-pic.tga.qq.com/b27599f241e8188d063e513c47c688c2.png",
+        "symbol_ids": "1514+1514+1514+1514+1514+1514+1514+1514+1514+1514+2515+2515+2515+2515+2515+2501+2501+2501+2501+2501+3515+3515+3515+3515+3515+3515+3515+3515+3515+3515",
+        "position": 2,
+        "position_desc": "中路",
+        "hurt_to_hero_total": 84528,
+        "be_hurt_by_hero_total": 38598,
+        "hurt_to_hero_total_rate": 0.2472,
+        "be_hurt_by_hero_total_rate": 0.1169,
+        "skin_id": 3
+      },
+      {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "hero_id": 126,
+        "hero_name": "夏侯惇",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+        "is_lose_mvp": 0,
+        "camp": 1,
+        "participation_rate": 85.7143,
+        "is_mvp": 0,
+        "kill_num": 2,
+        "assist_num": 10,
+        "death_num": 1,
+        "gold": 9543,
+        "hurt_total": 382424,
+        "be_hurt_total": 145408,
+        "kda": 12,
+        "hurt_total_rate": 0.2326,
+        "be_hurt_total_rate": 0.3425,
+        "mvp_score": 8.7,
+        "actual_player_name": "北京WB.暖阳",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80104,
+          "summoner_ability_name": "惩击",
+          "summoner_ability_rank": "LV.1解锁",
+          "summoner_ability_desc": "30秒CD：对身边的野怪和小兵造成真1500点的实伤害并眩晕1秒",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80104.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "不羁之刃",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/126/12630.png"
+          },
+          {
+            "skill_name": "噬目",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/126/12600.png"
+          },
+          {
+            "skill_name": "豪气斩",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/126/12610.png"
+          },
+          {
+            "skill_name": "龙卷闪",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/126/12620.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1522,
+            "equip_name": "巡守利斧",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1522.jpg",
+            "equip_desc_gain": "<p>+400最大生命</p>",
+            "equip_desc_function": "<p>被动-狩猎: 普攻/技能命中后，野怪每0.5秒受到70~140(+0.45%目标最大生命值)的物理伤害（远程攻击减半，对英雄伤害生效10%），持续2秒。受野怪伤害降低25%，获得来自野怪的经验提升30%、金币提升20%<br>被动-奖赏: 自己击杀或700范围内友方击杀野怪会增加自身30点最大生命，效果最多叠加15层<br>4分钟前：不参与兵线分配，单独获得50%金币/经验<br>10分钟前：对兵线伤害降低25%</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1534,
+            "equip_name": "怒龙剑盾",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1534.jpg",
+            "equip_desc_gain": "<p>+1100最大生命<br>+150物理防御<br>+150法术防御</p>",
+            "equip_desc_function": "<p>被动-重创：普攻与技能对兵线和野怪造成7%最大生命的物理伤害，同时恢复伤害效果50%的生命(远程攻击减半)（远程英雄减半）冷却2.5秒<br>被动-神力：普攻或技能对敌方英雄和防御塔造成3.5%最大生命的物理伤害(远程攻击减半)，冷却2.5秒<br></p>"
+          },
+          {
+            "equip_id": 1341,
+            "equip_name": "冰霜冲击",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1341.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+950最大生命<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>主动-冲击：在自身450范围内生成霜冻领域（持续0.75秒）：造成30%~60%减速，随后对敌人造成100~200法术伤害和冻结（持续⅔秒）<br>被动-冰甲：新增10%韧性属性，受到除压制外的硬控后获得10%生命值的护盾，持续5秒，该效果有15秒冷却时间。</p>"
+          },
+          {
+            "equip_id": 1331,
+            "equip_name": "红莲斗篷",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1331.jpg",
+            "equip_desc_gain": "<p>+240物理防御<br>+1350最大生命</p>",
+            "equip_desc_function": "<p>被动-业炎: 每秒灼烧375范围内的敌人并造成1.5%最大生命的法术伤害（对小兵和野怪造成双倍伤害）<br>被动-重伤：受到灼烧效果会降低敌方生命回复和吸血效果35%，持续2.5秒</p>"
+          },
+          {
+            "equip_id": 1321,
+            "equip_name": "力量腰带",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1321.jpg",
+            "equip_desc_gain": "<p>+900最大生命</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "暖阳",
+        "player_icon": "https://smhtv-pic.tga.qq.com/0f42b7c603eaddfb4e817dcea14280c4.png",
+        "symbol_ids": "1512+1512+1512+1512+1512+1512+1512+1512+1512+1512+2520+2520+2520+2520+2520+2520+2520+2501+2501+2501+3509+3509+3509+3509+3509+3518+3518+3518+3509+3518",
+        "position": 5,
+        "position_desc": "打野",
+        "hurt_to_hero_total": 73513,
+        "be_hurt_by_hero_total": 116530,
+        "hurt_to_hero_total_rate": 0.2226,
+        "be_hurt_by_hero_total_rate": 0.3408,
+        "skin_id": 5
+      },
+      {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "hero_id": 547,
+        "hero_name": "卢雅那",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/547.jpg",
+        "is_lose_mvp": 1,
+        "camp": 2,
+        "participation_rate": 66.6667,
+        "is_mvp": 0,
+        "kill_num": 1,
+        "assist_num": 3,
+        "death_num": 1,
+        "gold": 10342,
+        "hurt_total": 356701,
+        "be_hurt_total": 52622,
+        "kda": 4,
+        "hurt_total_rate": 0.2902,
+        "be_hurt_total_rate": 0.1413,
+        "mvp_score": 7,
+        "actual_player_name": "北京JDG.小寒",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [],
+        "BriefEquipList": [
+          {
+            "equip_id": 1126,
+            "equip_name": "末世",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1126.jpg",
+            "equip_desc_gain": "<p>+500最大生命<br>+40物理攻击<br>+20%攻击速度 <br>+20%物理吸血</p>",
+            "equip_desc_function": "<p>唯一被动-破败：普攻额外造成目标80~160（+7%目标额外最大生命）的物理伤害，冷却时间0.15秒</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1135,
+            "equip_name": "闪电匕首",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1135.jpg",
+            "equip_desc_gain": "<p>+40物理攻击<br>+35%攻击速度<br>+7.5%移速</p>",
+            "equip_desc_function": "<p>唯一被动-电弧：普攻额外造成40~80法术伤害，每3次普攻会释放一次连锁闪电，造成160~400法术伤害，冷却时间：0.15秒</p>"
+          },
+          {
+            "equip_id": 1155,
+            "equip_name": "仁者破晓",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1155.jpg",
+            "equip_desc_gain": "<p>+75物理攻击<br>+30%攻击速度<br>+15%暴击率</p>",
+            "equip_desc_function": "<p>被动-破甲：+15%物理穿透（远程英雄使用时效果翻倍）<br>被动-破晓：近战普通攻击伤害提升25点（远程英雄使用时效果翻倍）</p>"
+          },
+          {
+            "equip_id": 1136,
+            "equip_name": "影刃",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1136.jpg",
+            "equip_desc_gain": "<p>+45物理攻击<br>+35%攻击速度<br>+20%暴击率<br>+7.5%移动速度</p>",
+            "equip_desc_function": "<p>唯一被动-暴风：普攻命中增加10%攻速和5%移速(持续3秒，暴击后效果均翻倍)</p>"
+          },
+          {
+            "equip_id": 1325,
+            "equip_name": "守护者之铠",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1325.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "小寒",
+        "player_icon": "https://smhtv-pic.tga.qq.com/e26c65eb8f5c40bcbe7e9c365fc0982d.png",
+        "symbol_ids": "1512+1512+1512+1512+1512+1512+1512+1512+1512+1519+2504+2504+2504+2504+2504+2520+2520+2520+2520+2520+3514+3514+3514+3514+3514+3514+3514+3514+3514+3514",
+        "position": 7,
+        "position_desc": "发育路",
+        "hurt_to_hero_total": 97600,
+        "be_hurt_by_hero_total": 43547,
+        "hurt_to_hero_total_rate": 0.2854,
+        "be_hurt_by_hero_total_rate": 0.1319,
+        "skin_id": 2
+      },
+      {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "hero_id": 548,
+        "hero_name": "戈娅",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+        "is_lose_mvp": 0,
+        "camp": 1,
+        "participation_rate": 71.4286,
+        "is_mvp": 0,
+        "kill_num": 1,
+        "assist_num": 9,
+        "death_num": 2,
+        "gold": 10952,
+        "hurt_total": 567002,
+        "be_hurt_total": 61481,
+        "kda": 5,
+        "hurt_total_rate": 0.3449,
+        "be_hurt_total_rate": 0.1448,
+        "mvp_score": 7.5,
+        "actual_player_name": "北京WB.昭珏",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "弹射起步",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/548/54810.png"
+          },
+          {
+            "skill_name": "漂移疾射",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/548/54800.png"
+          },
+          {
+            "skill_name": "逆转射击",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/548/54820.png"
+          },
+          {
+            "skill_name": "黑砂爆弹",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/548/54830.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1126,
+            "equip_name": "末世",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1126.jpg",
+            "equip_desc_gain": "<p>+500最大生命<br>+40物理攻击<br>+20%攻击速度 <br>+20%物理吸血</p>",
+            "equip_desc_function": "<p>唯一被动-破败：普攻额外造成目标80~160（+7%目标额外最大生命）的物理伤害，冷却时间0.15秒</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1135,
+            "equip_name": "闪电匕首",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1135.jpg",
+            "equip_desc_gain": "<p>+40物理攻击<br>+35%攻击速度<br>+7.5%移速</p>",
+            "equip_desc_function": "<p>唯一被动-电弧：普攻额外造成40~80法术伤害，每3次普攻会释放一次连锁闪电，造成160~400法术伤害，冷却时间：0.15秒</p>"
+          },
+          {
+            "equip_id": 1155,
+            "equip_name": "仁者破晓",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1155.jpg",
+            "equip_desc_gain": "<p>+75物理攻击<br>+30%攻击速度<br>+15%暴击率</p>",
+            "equip_desc_function": "<p>被动-破甲：+15%物理穿透（远程英雄使用时效果翻倍）<br>被动-破晓：近战普通攻击伤害提升25点（远程英雄使用时效果翻倍）</p>"
+          },
+          {
+            "equip_id": 1325,
+            "equip_name": "守护者之铠",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1325.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          },
+          {
+            "equip_id": 1133,
+            "equip_name": "无尽战刃",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1133.jpg",
+            "equip_desc_gain": "<p>+120物理攻击<br>+20%暴击率</p>",
+            "equip_desc_function": "<p>唯一被动-无尽：获得20%暴击效果，每2%暴击增加1%暴击效果，最多不超过50%</p>"
+          }
+        ],
+        "player_name": "昭珏",
+        "player_icon": "https://smhtv-pic.tga.qq.com/77b1b4f1fb0c01cd4eb143d5099f7739.png",
+        "symbol_ids": "1519+1519+1519+1519+1519+1519+1519+1519+1519+1519+2517+2517+2504+2504+2504+2504+2504+2504+2504+2504+3514+3514+3514+3514+3514+3514+3514+3514+3514+3514",
+        "position": 7,
+        "position_desc": "发育路",
+        "hurt_to_hero_total": 77942,
+        "be_hurt_by_hero_total": 45924,
+        "hurt_to_hero_total_rate": 0.2361,
+        "be_hurt_by_hero_total_rate": 0.1343,
+        "skin_id": 3
+      },
+      {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "hero_id": 544,
+        "hero_name": "赵怀真",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/544.jpg",
+        "is_lose_mvp": 0,
+        "camp": 2,
+        "participation_rate": 50,
+        "is_mvp": 0,
+        "kill_num": 1,
+        "assist_num": 2,
+        "death_num": 3,
+        "gold": 6550,
+        "hurt_total": 57177,
+        "be_hurt_total": 106923,
+        "kda": 1,
+        "hurt_total_rate": 0.0465,
+        "be_hurt_total_rate": 0.2872,
+        "mvp_score": 4.9,
+        "actual_player_name": "北京JDG.无畏",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "拨云见明",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/544/54410.png"
+          },
+          {
+            "skill_name": "气定神凝",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/544/54420.png"
+          },
+          {
+            "skill_name": "气随心动",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/544/54400.png"
+          },
+          {
+            "skill_name": "阴阳逆转",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/544/54430.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1724,
+            "equip_name": "近卫·救赎",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1724.jpg",
+            "equip_desc_gain": "<p>+1200生命值<br>+7.5%移速</p>",
+            "equip_desc_function": "<p>主动-救援：范围内友方英雄立即获得240~480+10%最大生命值护盾，持续4秒（CD:60秒）游走装主动技能队伍共享冷却<br>被动-守护光环：增加自身65~130物理和法术防御和(+0.6%目标额外生命)每5秒回血，对800范围友方造成50%效果<br>被动-奖赏：增加400~800最大生命值，增加25~50主攻属性（1主攻击属性=1物理攻击或2法术攻击）<br>被动-游击：每3秒增加自身6经验，每隔10秒传送一枚掉落的金币到英雄附近，增加队伍中经济最低的英雄6金币(众星峡谷中的效果保持不变) </p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1341,
+            "equip_name": "冰霜冲击",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1341.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+950最大生命<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>主动-冲击：在自身450范围内生成霜冻领域（持续0.75秒）：造成30%~60%减速，随后对敌人造成100~200法术伤害和冻结（持续⅔秒）<br>被动-冰甲：新增10%韧性属性，受到除压制外的硬控后获得10%生命值的护盾，持续5秒，该效果有15秒冷却时间。</p>"
+          },
+          {
+            "equip_id": 1323,
+            "equip_name": "神隐斗篷",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1323.jpg",
+            "equip_desc_gain": "<p>+150法术防御<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          },
+          {
+            "equip_id": 1323,
+            "equip_name": "神隐斗篷",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1323.jpg",
+            "equip_desc_gain": "<p>+150法术防御<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "无畏",
+        "player_icon": "https://smhtv-pic.tga.qq.com/b22950d418b901f7aadffc1793f6be0c.png",
+        "symbol_ids": "1512+1512+1512+1512+1512+1512+1512+1512+1512+1512+2515+2515+2515+2515+2515+2515+2515+2515+2515+2515+3509+3509+3509+3509+3509+3509+3509+3509+3509+3509",
+        "position": 4,
+        "position_desc": "游走",
+        "hurt_to_hero_total": 29832,
+        "be_hurt_by_hero_total": 102017,
+        "hurt_to_hero_total_rate": 0.0872,
+        "be_hurt_by_hero_total_rate": 0.309,
+        "skin_id": 3
+      },
+      {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "hero_id": 180,
+        "hero_name": "哪吒",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+        "is_lose_mvp": 0,
+        "camp": 2,
+        "participation_rate": 83.3333,
+        "is_mvp": 0,
+        "kill_num": 1,
+        "assist_num": 4,
+        "death_num": 4,
+        "gold": 9173,
+        "hurt_total": 372195,
+        "be_hurt_total": 89888,
+        "kda": 1.3,
+        "hurt_total_rate": 0.3028,
+        "be_hurt_total_rate": 0.2414,
+        "mvp_score": 5.5,
+        "actual_player_name": "北京JDG.无双",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80104,
+          "summoner_ability_name": "惩击",
+          "summoner_ability_rank": "LV.1解锁",
+          "summoner_ability_desc": "30秒CD：对身边的野怪和小兵造成真1500点的实伤害并眩晕1秒",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80104.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "乾坤·天降",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/180/18030.png"
+          },
+          {
+            "skill_name": "混天绫·束",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/180/18020.png"
+          },
+          {
+            "skill_name": "火焰三尖枪",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/180/18010.png"
+          },
+          {
+            "skill_name": "炙炼火种",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/180/18000.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 1533,
+            "equip_name": "贪婪之噬",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1533.jpg",
+            "equip_desc_gain": "<p>+90物理攻击<br>+5%移速<br>+7.5%冷却</p>",
+            "equip_desc_function": "<p>被动-狩猎：普攻/技能命中后，野怪每0.5秒受到90~180(+0.6%目标最大生命值)的物理伤害（远程攻击减半，对英雄伤害生效25%），持续2秒。受到野怪伤害降低25%，获得来自野怪的经验提升30%、金币提升20%。<br>被动-奖赏：自己击杀或700范围内友方击杀野怪增加自身3点物理攻击和0.2%冷却缩减，最多叠加25层<br>4分钟前：不参与兵线分配，单独获得50%金币/经验<br>10分钟前：对兵线伤害降低25%</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1137,
+            "equip_name": "暗影战斧",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1137.jpg",
+            "equip_desc_gain": "<p>+80物理攻击<br>+10%冷却缩减<br>+500最大生命</p>",
+            "equip_desc_function": "<p>唯一被动-切割：增加90~180点物理穿透</p>"
+          },
+          {
+            "equip_id": 1534,
+            "equip_name": "怒龙剑盾",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1534.jpg",
+            "equip_desc_gain": "<p>+1100最大生命<br>+150物理防御<br>+150法术防御</p>",
+            "equip_desc_function": "<p>被动-重创：普攻与技能对兵线和野怪造成7%最大生命的物理伤害，同时恢复伤害效果50%的生命(远程攻击减半)（远程英雄减半）冷却2.5秒<br>被动-神力：普攻或技能对敌方英雄和防御塔造成3.5%最大生命的物理伤害(远程攻击减半)，冷却2.5秒<br></p>"
+          },
+          {
+            "equip_id": 1341,
+            "equip_name": "冰霜冲击",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1341.jpg",
+            "equip_desc_gain": "<p>+150物理防御<br>+950最大生命<br>+7.5%冷却缩减</p>",
+            "equip_desc_function": "<p>主动-冲击：在自身450范围内生成霜冻领域（持续0.75秒）：造成30%~60%减速，随后对敌人造成100~200法术伤害和冻结（持续⅔秒）<br>被动-冰甲：新增10%韧性属性，受到除压制外的硬控后获得10%生命值的护盾，持续5秒，该效果有15秒冷却时间。</p>"
+          }
+        ],
+        "player_name": "无双",
+        "player_icon": "https://smhtv-pic.tga.qq.com/e740d55cf512b63c82d92c0761666e3d.png",
+        "symbol_ids": "1520+1504+1504+1504+1504+1504+1504+1504+1504+1504+2517+2517+2517+2517+2517+2517+2517+2517+2517+2517+3514+3514+3514+3514+3514+3514+3514+3514+3514+3514",
+        "position": 5,
+        "position_desc": "打野",
+        "hurt_to_hero_total": 81074,
+        "be_hurt_by_hero_total": 75759,
+        "hurt_to_hero_total_rate": 0.2371,
+        "be_hurt_by_hero_total_rate": 0.2294,
+        "skin_id": 7
+      },
+      {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "hero_id": 128,
+        "hero_name": "曹操",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+        "is_lose_mvp": 0,
+        "camp": 2,
+        "participation_rate": 66.6667,
+        "is_mvp": 0,
+        "kill_num": 1,
+        "assist_num": 3,
+        "death_num": 3,
+        "gold": 8879,
+        "hurt_total": 289769,
+        "be_hurt_total": 80942,
+        "kda": 1.3,
+        "hurt_total_rate": 0.2357,
+        "be_hurt_total_rate": 0.2174,
+        "mvp_score": 5.9,
+        "actual_player_name": "北京JDG.光明",
+        "SummonerAbilityInfo": {
+          "summoner_ability_id": 80115,
+          "summoner_ability_name": "闪现",
+          "summoner_ability_rank": "LV.19解锁",
+          "summoner_ability_desc": "120秒CD：向指定方向位移一段距离",
+          "summoner_ability_icon": "https://res.edata.qq.com/sgame/static/images/summoner_ability/80115.jpg"
+        },
+        "BriefHeroSkillList": [
+          {
+            "skill_name": "争霸",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/128/12800.png"
+          },
+          {
+            "skill_name": "浴血枭雄",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/128/12830.png"
+          },
+          {
+            "skill_name": "纵横天下",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/128/12820.png"
+          },
+          {
+            "skill_name": "霸道之刃",
+            "skill_icon": "https://res.edata.qq.com/sgame/static/images/hero_skill/128/12810.png"
+          }
+        ],
+        "BriefEquipList": [
+          {
+            "equip_id": 13310,
+            "equip_name": "冰痕之握",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/13310.jpg",
+            "equip_desc_gain": "<p>+10%冷却缩减<br>+300物理防御<br>+55物理攻击</p>",
+            "equip_desc_function": "<p>唯一被动-强击：使用技能后，5秒内的下一次普攻对范围内敌人额外造成140~280（+0.4额外Ad）物理伤害，并减少15%~30%移速（远程攻击减速效果减半），持续0.5秒，该效果冷却时间1.25秒</p>"
+          },
+          {
+            "equip_id": 1422,
+            "equip_name": "抵抗之靴",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1422.jpg",
+            "equip_desc_gain": "<p>+50物理防御<br>+100法术防御</p>",
+            "equip_desc_function": "<p>被动-神速：+50移动速度（所有鞋类装备的移速加成效果不叠加）<br>被动-坚韧：+25%韧性</p>"
+          },
+          {
+            "equip_id": 1137,
+            "equip_name": "暗影战斧",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1137.jpg",
+            "equip_desc_gain": "<p>+80物理攻击<br>+10%冷却缩减<br>+500最大生命</p>",
+            "equip_desc_function": "<p>唯一被动-切割：增加90~180点物理穿透</p>"
+          },
+          {
+            "equip_id": 11311,
+            "equip_name": "纯净苍穹",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/11311.jpg",
+            "equip_desc_gain": "<p>+80物理攻击<br>+10%冷却缩减<br>+150物理防御</p>",
+            "equip_desc_function": "<p>唯一主动-驱散：获得30%减伤，持续3秒，冷却时间：75秒<br>被动-残废：技能对首个命中的敌方英雄造成10%~20%减速，并使其对自己的伤害降低20%，持续3秒，该效果有8秒冷却时间</p>"
+          },
+          {
+            "equip_id": 1158,
+            "equip_name": "血魂刃",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/1158.jpg",
+            "equip_desc_gain": "<p>+35物理攻击<br>+12%物理吸血</p>",
+            "equip_desc_function": ""
+          },
+          {
+            "equip_id": 11211,
+            "equip_name": "精钢锻刀",
+            "equip_icon": "https://res.edata.qq.com/sgame/static/images/equipment/11211.jpg",
+            "equip_desc_gain": "<p>+15%攻击速度<br>+450最大生命</p>",
+            "equip_desc_function": ""
+          }
+        ],
+        "player_name": "光明",
+        "player_icon": "https://smhtv-pic.tga.qq.com/c5791faffd04cd047702b2ec78c0d23c.png",
+        "symbol_ids": "1504+1504+1504+1504+1504+1504+1504+1504+1504+1504+2517+2517+2517+2517+2517+2517+2517+2517+2517+2517+3514+3514+3514+3514+3514+3514+3514+3514+3514+3514",
+        "position": 6,
+        "position_desc": "对抗路",
+        "hurt_to_hero_total": 48888,
+        "be_hurt_by_hero_total": 70266,
+        "hurt_to_hero_total_rate": 0.143,
+        "be_hurt_by_hero_total_rate": 0.2128,
+        "skin_id": 9
+      }
+    ],
+    "bp_list": [
+      {
+        "camp": 1,
+        "is_ban_or_pick": 0,
+        "hero_id": 509,
+        "hero_name": "盾山",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 0,
+        "hero_id": 525,
+        "hero_name": "鲁班大师",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 0,
+        "hero_id": 521,
+        "hero_name": "海月",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 0,
+        "hero_id": 140,
+        "hero_name": "关羽",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 1,
+        "hero_id": 312,
+        "hero_name": "沈梦溪",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 1,
+        "hero_id": 157,
+        "hero_name": "不知火舞",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg",
+        "position": 1
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 1,
+        "hero_id": 128,
+        "hero_name": "曹操",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 1,
+        "hero_id": 171,
+        "hero_name": "张飞",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg",
+        "position": 2
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 1,
+        "hero_id": 548,
+        "hero_name": "戈娅",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+        "position": 1
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 1,
+        "hero_id": 180,
+        "hero_name": "哪吒",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+        "position": 2
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 0,
+        "hero_id": 502,
+        "hero_name": "裴擒虎",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 0,
+        "hero_id": 196,
+        "hero_name": "百里守约",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 0,
+        "hero_id": 139,
+        "hero_name": "老夫子",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/139.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 0,
+        "hero_id": 584,
+        "hero_name": "元流之子(射手)",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/584.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 0,
+        "hero_id": 121,
+        "hero_name": "芈月",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/121.jpg",
+        "position": 0
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 0,
+        "hero_id": 550,
+        "hero_name": "空空儿",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/550.jpg",
+        "position": 0
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 1,
+        "hero_id": 547,
+        "hero_name": "卢雅那",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/547.jpg",
+        "position": 3
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 1,
+        "hero_id": 518,
+        "hero_name": "马超",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg",
+        "position": 3
+      },
+      {
+        "camp": 1,
+        "is_ban_or_pick": 1,
+        "hero_id": 126,
+        "hero_name": "夏侯惇",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+        "position": 4
+      },
+      {
+        "camp": 2,
+        "is_ban_or_pick": 1,
+        "hero_id": 544,
+        "hero_name": "赵怀真",
+        "hero_icon": "https://res.edata.qq.com/sgame/static/images/hero/544.jpg",
+        "position": 4
+      }
+    ],
+    "video_list": []
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "providers_allowed": ["deepseek"],
+  "gpt_enabled": false,
+  "paid_calls_enabled": false,
+  "spend_limit_cny": 0,
+  "reason": "User chose no paid calls for this implementation run",
+  "rerank_max_candidates": 32,
+  "rerank_final_top_k": 8,
+  "historical_llm_results": "exploratory_only_possible_pretraining_contamination",
+  "gpt_condition": "Only after DeepSeek shows verified benefit and the user separately authorizes GPT integration"
+}

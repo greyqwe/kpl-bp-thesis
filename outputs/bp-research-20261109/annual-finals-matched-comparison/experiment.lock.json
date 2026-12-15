@@ -1,0 +1,97 @@
+{
+  "evaluation": "matched_retrospective_annual_finals",
+  "independentProspectiveTest": false,
+  "reference": "f50aec44807c07c660e92c334061feed73c7c71e28d4390b161afe07fc721baf",
+  "baseRuntime": "a6bffbd063af8c47c6e95dec851481e4ce0b45fa5cc7a2c4b6858d813cbb2058",
+  "strengthContext": "fb0a45de4e864fe24e8060ad64753acc5408375d59927fd4de74b52704d7581e",
+  "strengthArm": "without_counter",
+  "dateFrom": "2026-10-02",
+  "arms": [
+    "stage_frequency",
+    "reference",
+    "ban_residual",
+    "double_residual"
+  ],
+  "trainBefore": "2026-08-13",
+  "warmupSeries": 6,
+  "doubleCandidateHead": 96,
+  "parameters": {
+    "ban": {
+      "trees": 314,
+      "weight": 1.0
+    },
+    "double": {
+      "trees": 100,
+      "weight": 1.0
+    }
+  },
+  "ranker": {
+    "loss_function": "PairLogit",
+    "eval_metric": "NDCG:top=8",
+    "iterations": 350,
+    "learning_rate": 0.03,
+    "depth": 4,
+    "l2_leaf_reg": 10,
+    "random_seed": 20261023,
+    "thread_count": 4,
+    "allow_writing_files": false,
+    "verbose": false
+  },
+  "inputFiles": [
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-full-replay/experiment.lock.json",
+      "sha256": "c84ed70389f884f9cb59d6c6056096881943831234a0e832c9ef01c7d3e7f288"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-full-replay/predictions.json",
+      "sha256": "52c4414f65696c6570a088e8b8edfeb364f7d29351d49707b02ca3435f11022f"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-full-replay/comparison.json",
+      "sha256": "03ec70608c7ae42321b046f7f7f2839d6ddcf2f5b87786bab1062d84e41c4dbd"
+    },
+    {
+      "path": "outputs/bp-ban-round-ranking/comparison.json",
+      "sha256": "1c37a6dc65e23206b7a9c1c2a0f3d8eb870aa9db29d556c81e63257580454b2e"
+    },
+    {
+      "path": "outputs/bp-double-pick-head96/comparison.json",
+      "sha256": "5d37f503cecdbaf67fcd86823de086e39e24145c071fdce419991cca98094bf8"
+    },
+    {
+      "path": "outputs/bp-data-v8_1/games.jsonl",
+      "sha256": "2937f5c3b3d3873a23ca33a18cb0c298c2050ad25cb590efe58f54ff49ae93c7"
+    },
+    {
+      "path": "outputs/bp-data-v8_1/states.jsonl",
+      "sha256": "01bf09d0db5ba1ae4054c201860cbfa643b873fd7a740960518b1dbeca51e892"
+    },
+    {
+      "path": "outputs/bp-data-v8_1/split_manifest.json",
+      "sha256": "99c546f83dbeb982913b95c34a878ce218295d230059ed1003b7dd797716384d"
+    }
+  ],
+  "implementation": [
+    {
+      "path": "scripts/evaluate_annual_finals_matched.py",
+      "sha256": "df584231a813c27010a0bd2b7e5b6e86a89b9d47c7bc002ea100ce15da4dc433"
+    },
+    {
+      "path": "scripts/evaluate_annual_finals_full.py",
+      "sha256": "f90c95906b994ef9bc9fafa1af3e6bf5f59a12aac6bda8a90df72fa0d12d9df2"
+    },
+    {
+      "path": "scripts/evaluate_annual_finals.py",
+      "sha256": "fe9dd4b47e68443ea58c467cb5d6b1071ef3090ab01e41b4d62261d3c74af852"
+    },
+    {
+      "path": "scripts/evaluate_ban_round_ranking.py",
+      "sha256": "237bef6308869be32c02f83c0844d4478a61321f445c740c911c907d04683cd6"
+    },
+    {
+      "path": "scripts/train_double_pick_head_reranker.py",
+      "sha256": "11e10573878aeaa09a91705e40bcc372f093697a1b3a65e6d5df764c48d70521"
+    }
+  ],
+  "fingerprint": "bf8c9e1c0ee748cfa98b0e210943dd43ebe625d35241c10abb7941407bf2d4b4"
+}

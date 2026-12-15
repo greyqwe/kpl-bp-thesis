@@ -1,0 +1,30 @@
+{
+  "fingerprint": "947c146789b377d11231d5d4d56c15a0125a34e042c56210058aabb301704a2f",
+  "gamesFile": {
+    "path": "outputs/bp-research-20261109/annual-finals-rolling-history/games.jsonl",
+    "sha256": "bfc6174dfcb707e24c68f43562ec1b0cbfc229d4ab5bd4a1a7afc81b9c5e0514"
+  },
+  "games": 223,
+  "series": 51,
+  "through": "2026-11-08",
+  "excludedSeries": [
+    {
+      "match": "2026101502",
+      "errors": [
+        "invalid_battle_in_series"
+      ],
+      "affected": [
+        "1054884368_18_1792068122"
+      ]
+    },
+    {
+      "match": "2026102201",
+      "errors": [
+        "invalid_battle_in_series"
+      ],
+      "affected": [
+        "1054884368_15_1792663236"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "evaluation": "retrospective_holdout_append",
+  "series": "20260004:2026111401",
+  "date": "2026-11-14",
+  "score": {
+    "北京JDG": 3,
+    "北京WB": 4
+  },
+  "finalGames": 6,
+  "totalGames": 236,
+  "warnings": [
+    "special_final_excluded_from_normal_bp"
+  ],
+  "final": {
+    "ban_residual": {
+      "all": {
+        "states": 102,
+        "series": 1,
+        "hit1": 13,
+        "top1": 0.12745098039215685,
+        "hit3": 35,
+        "top3": 0.3431372549019608,
+        "hit8": 62,
+        "top8": 0.6078431372549019,
+        "microTop8": 0.6078431372549019
+      },
+      "ban": {
+        "states": 60,
+        "series": 1,
+        "hit1": 12,
+        "top1": 0.2,
+        "hit3": 26,
+        "top3": 0.43333333333333335,
+        "hit8": 44,
+        "top8": 0.7333333333333333,
+        "microTop8": 0.7333333333333333
+      },
+      "single": {
+        "states": 24,
+        "series": 1,
+        "hit1": 0,
+        "top1": 0.0,
+        "hit3": 7,
+        "top3": 0.2916666666666667,
+        "hit8": 15,
+        "top8": 0.625,
+        "microTop8": 0.625
+      },
+      "double": {
+        "states": 18,
+        "series": 1,
+        "hit1": 1,
+        "top1": 0.05555555555555555,
+        "hit3": 2,
+        "top3": 0.1111111111111111,
+        "hit8": 3,
+        "top8": 0.16666666666666666,
+        "microTop8": 0.16666666666666666
+      },
+      "pick": {
+        "states": 42,
+        "series": 1,
+        "hit1": 1,
+        "top1": 0.023809523809523808,
+        "hit3": 9,
+        "top3": 0.21428571428571427,
+        "hit8": 18,
+        "top8": 0.42857142857142855,
+        "microTop8": 0.42857142857142855
+      }
+    },
+    "ban_residual_recent": {
+      "all": {
+        "states": 102,
+        "series": 1,
+        "hit1": 17,
+        "top1": 0.16666666666666666,
+        "hit3": 46,
+        "top3": 0.45098039215686275,
+        "hit8": 69,
+        "top8": 0.6764705882352942,
+        "microTop8": 0.6764705882352942
+      },
+      "ban": {
+        "states": 60,
+        "series": 1,
+        "hit1": 14,
+        "top1": 0.23333333333333334,
+        "hit3": 32,
+        "top3": 0.5333333333333333,
+        "hit8": 47,
+        "top8": 0.7833333333333333,
+        "microTop8": 0.7833333333333333
+      },
+      "single": {
+        "states": 24,
+        "series": 1,
+        "hit1": 3,
+        "top1": 0.125,
+        "hit3": 11,
+        "top3": 0.4583333333333333,
+        "hit8": 17,
+        "top8": 0.7083333333333334,
+        "microTop8": 0.7083333333333334
+      },
+      "double": {
+        "states": 18,
+        "series": 1,
+        "hit1": 0,
+        "top1": 0.0,
+        "hit3": 3,
+        "top3": 0.16666666666666666,
+        "hit8": 5,
+        "top8": 0.2777777777777778,
+        "microTop8": 0.2777777777777778
+      },
+      "pick": {
+        "states": 42,
+        "series": 1,
+        "hit1": 3,
+        "top1": 0.07142857142857142,
+        "hit3": 14,
+        "top3": 0.3333333333333333,
+        "hit8": 22,
+        "top8": 0.5238095238095238,
+        "microTop8": 0.5238095238095238
+      }
+    }
+  },
+  "combined": {
+    "ban_residual": {
+      "all": {
+        "states": 4012,
+        "series": 54,
+        "hit1": 714,
+        "top1": 0.1783587509077705,
+        "hit3": 1617,
+        "top3": 0.3993100944081338,
+        "hit8": 2632,
+        "top8": 0.6553921568627454,
+        "microTop8": 0.6560319042871385
+      },
+      "ban": {
+        "states": 2360,
+        "series": 54,
+        "hit1": 500,
+        "top1": 0.20697530864197536,
+        "hit3": 1064,
+        "top3": 0.4377777777777779,
+        "hit8": 1704,
+        "top8": 0.7166975308641974,
+        "microTop8": 0.7220338983050848
+      },
+      "single": {
+        "states": 944,
+        "series": 54,
+        "hit1": 169,
+        "top1": 0.19174382716049385,
+        "hit3": 432,
+        "top3": 0.4709876543209876,
+        "hit8": 689,
+        "top8": 0.7354166666666667,
+        "microTop8": 0.7298728813559322
+      },
+      "double": {
+        "states": 708,
+        "series": 54,
+        "hit1": 45,
+        "top1": 0.06512345679012345,
+        "hit3": 121,
+        "top3": 0.17551440329218104,
+        "hit8": 239,
+        "top8": 0.34434156378600833,
+        "microTop8": 0.3375706214689266
+      },
+      "pick": {
+        "states": 1652,
+        "series": 54,
+        "hit1": 214,
+        "top1": 0.1374779541446208,
+        "hit3": 553,
+        "top3": 0.34435626102292777,
+        "hit8": 928,
+        "top8": 0.5678130511463847,
+        "microTop8": 0.5617433414043583
+      }
+    },
+    "ban_residual_recent": {
+      "all": {
+        "states": 4012,
+        "series": 54,
+        "hit1": 866,
+        "top1": 0.211437908496732,
+        "hit3": 1771,
+        "top3": 0.4375272331154683,
+        "hit8": 2787,
+        "top8": 0.6910493827160494,
+        "microTop8": 0.694666001994018
+      },
+      "ban": {
+        "states": 2360,
+        "series": 54,
+        "hit1": 559,
+        "top1": 0.23064814814814813,
+        "hit3": 1126,
+        "top3": 0.4681481481481481,
+        "hit8": 1774,
+        "top8": 0.7457716049382717,
+        "microTop8": 0.7516949152542373
+      },
+      "single": {
+        "states": 944,
+        "series": 54,
+        "hit1": 228,
+        "top1": 0.2383487654320987,
+        "hit3": 484,
+        "top3": 0.5189814814814816,
+        "hit8": 731,
+        "top8": 0.7707561728395064,
+        "microTop8": 0.774364406779661
+      },
+      "double": {
+        "states": 708,
+        "series": 54,
+        "hit1": 79,
+        "top1": 0.11152263374485598,
+        "hit3": 161,
+        "top3": 0.22685185185185186,
+        "hit8": 282,
+        "top8": 0.40236625514403285,
+        "microTop8": 0.3983050847457627
+      },
+      "pick": {
+        "states": 1652,
+        "series": 54,
+        "hit1": 307,
+        "top1": 0.183994708994709,
+        "hit3": 645,
+        "top3": 0.3937830687830688,
+        "hit8": 1013,
+        "top8": 0.6128747795414464,
+        "microTop8": 0.6131961259079903
+      }
+    }
+  },
+  "pairedInterval95": [
+    0.023928830791575883,
+    0.046151053013798106
+  ],
+  "sources": [
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-matches.json",
+      "sha256": "6f5a705db2e931978873955c551e98a21ba4d859181bfa0cc022a96a586fb479"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_22_1794649999.json",
+      "sha256": "bb6568752524141fb4b89c4d9c424bdf8d3869cc348c600e9a2e37bb55de282b"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_23_1794652125.json",
+      "sha256": "08b22d70f7e5d8b1267f6759b68ec8708c9f7fb33c0fcb052f731b77c04c73cf"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_24_1794654181.json",
+      "sha256": "b66a7dc08160f585a7c615a936e7169f157f8129a45286bec3f274e62251d5eb"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_25_1794657957.json",
+      "sha256": "d848d38c5cf80d26178916b48443f29498cd575a05249f40468c3f063001160f"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_26_1794659898.json",
+      "sha256": "911643ac68da4465a72a3bc1408964860d3a317f58b5afee53e1702cfa70e1b6"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_27_1794661838.json",
+      "sha256": "36266dbaf15ac9b3a69290731aeac0c651d85e9e6b2945550fc7c79350b5aa4b"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-through-final/official/annual-finals-battles/1054884368_28_1794664107.json",
+      "sha256": "f810114b71fc0041ec0eedb572349207950395db33ca0cd00d3f06d373ccabbb"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-rolling-history/games.jsonl",
+      "sha256": "bfc6174dfcb707e24c68f43562ec1b0cbfc229d4ab5bd4a1a7afc81b9c5e0514"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-rule-sensitivity-v2/predictions.json",
+      "sha256": "5c8468676566175609012ccd798701d4469700c0806bbb957a8b3cfa00a20c5b"
+    },
+    {
+      "path": "outputs/bp-research-20261109/annual-finals-rolling-history/predictions.json",
+      "sha256": "ef92dd76eb432ee5af983656b5f64eba58ea0c73ea9f65d4df5a1337d73d56ce"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+#seasonEvidenceDialog{width:min(850px,92vw);max-height:85vh;overflow:auto}
+#seasonEvidenceDialog select{max-width:100%;padding:8px;background:#172438;color:#eef3ff;border:1px solid #64748b;border-radius:6px}
+.season-fact{padding:12px 0;border-bottom:1px solid #536177;line-height:1.65;overflow-wrap:anywhere}
+.season-fact p{margin:6px 0}.season-fact a{color:#8dd6ff}.season-evidence{margin-top:10px}.season-evidence summary{cursor:pointer}
+.season-table{overflow-x:auto}.season-table table{width:100%;border-collapse:collapse}.season-table th,.season-table td{padding:8px;text-align:left;border-bottom:1px solid #536177;font-variant-numeric:tabular-nums}.season-phase{margin:12px 0;padding:12px;border:1px solid #536177;border-radius:8px}.season-phase summary{cursor:pointer}.season-phase-data h3{margin-top:0}

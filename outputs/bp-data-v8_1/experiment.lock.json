@@ -1,0 +1,828 @@
+{
+  "protocol": {
+    "version": "kpl-top8-v8.1",
+    "top_k": 8,
+    "target": 0.8,
+    "primary_metric": "equal_BO_complete_action_Hit_at_8",
+    "target_league": "20260003",
+    "training_leagues": [
+      "20240003",
+      "20240004",
+      "20250001",
+      "20250002",
+      "20250003",
+      "20250004",
+      "20260001",
+      "20260002",
+      "20260003"
+    ],
+    "data_through": "2026-09-12",
+    "excluded_years": [
+      2022,
+      2023
+    ],
+    "normal_rule": "observed_10ban",
+    "rule_status": "Observed ordered 20-action/17-submission normal draft; full official special rules not verified",
+    "source_directory": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt",
+    "calibration_fit_BO_target": 20,
+    "calibration_check_BO_target": 10,
+    "whole_date_boundaries": true,
+    "development_initial_fraction": 0.4,
+    "development_folds": 3,
+    "inner_stop_fraction": 0.15,
+    "snapshot_update": "Freeze cross-BO statistics at segment start; training features use each BO's prior-day cutoff",
+    "seed": 20261023,
+    "refit_seeds": [
+      20261024,
+      20261025
+    ],
+    "prediction_configuration_limit": 40,
+    "confidence_configuration_limit": 3,
+    "ai_extraction_pilot_limit": 50,
+    "ai_providers_allowed": [
+      "deepseek"
+    ],
+    "gpt_enabled": false,
+    "ai_paid_batch_enabled": false,
+    "ai_rerank_weights": [
+      0.1,
+      0.25
+    ],
+    "ai_candidate_limit": 32,
+    "halflife_days": [
+      0,
+      14,
+      30,
+      60,
+      120
+    ],
+    "patch_transfer_weights": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "smoothing_values": [
+      5,
+      15,
+      30
+    ],
+    "ranker_depths": [
+      4,
+      6
+    ],
+    "ranker_l2": [
+      3,
+      10
+    ],
+    "ranker_iterations": 500,
+    "ranker_learning_rate": 0.05,
+    "early_stopping_rounds": 60,
+    "threads": 4,
+    "negative_hard": 64,
+    "negative_random": 64,
+    "fusion_weights": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "bootstrap_resamples": 2000,
+    "minimum_prospective_BO_target": 30,
+    "failure_policy": "All in-scope valid states remain in denominator, including candidate omission, illegal output and prediction failure",
+    "unseen_test": "No new-event answers are read or imported by these scripts; already inspected historical material is development only",
+    "selection": "Equal-BO Top8, then double-pick Top8, then stability and simplicity; no highest-seed selection",
+    "candidate_role_policy": "Full rule-compatible actions; uncertain/current role tags do not hard-remove historical candidates",
+    "ban_role_filter": "Product preference; measure filtered true targets as misses; never a data quality exclusion",
+    "notes": [
+      "No promise that target 80 percent will be achieved.",
+      "Reserve calibration BOs before any new experiment. Complete dates may increase the reserve counts slightly.",
+      "Old 8-ban and special blind games are retained in quarantine/inventory but not converted to ordinary 10-ban actions.",
+      "Ranker iteration and negative-sampling bounds are initial resource controls; record any adjustment before running it."
+    ]
+  },
+  "sourceFiles": [
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_matches.csv",
+      "sha256": "70fb7b43423f69bdb2d6589bc427812e755751b975311c100a0239067e6512fe",
+      "rows": 107
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_battles.csv",
+      "sha256": "74e2298569b70b06b89546aece4b2d0c59422df0496262fe815059bd2a5eb231",
+      "rows": 428
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_players.csv",
+      "sha256": "fb1ad81e776896dff0cb58fc6320006f45cf0749b482d50d4436d07b4b54925d",
+      "rows": 4280
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_bp.csv",
+      "sha256": "848c00f76c309c0ca318364a70154bb2c0817704213055626a2d1433d3d04024",
+      "rows": 7685
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_matches.csv",
+      "sha256": "e77cd4a8a5a13bcc5856d2b3cb4add0ee37c058c60344a3bbbddde1ba552bd61",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_battles.csv",
+      "sha256": "0b913ada69fcf260ad252b8f6a066a3d14c45d800ea00719f78ebd9e69c8f9f7",
+      "rows": 463
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_players.csv",
+      "sha256": "a919ddbbf2e6ef5d04673b4b8441f3d93b693d10a900ef594ab3c9b660a099e3",
+      "rows": 4630
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_bp.csv",
+      "sha256": "5ccd0b97242ed8ee7c93a30a45c28aefe58738ba70fed80813ede4e0bf55e678",
+      "rows": 8244
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_matches.csv",
+      "sha256": "426195909251db50ab70dfaf3e99a3515ee407d666beada8a5f3b5e337ad5d56",
+      "rows": 111
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_battles.csv",
+      "sha256": "9494b4ad08db8f76b3da50046168a3153d5e73b01a8c267fd454d43ebe4d49b8",
+      "rows": 478
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_players.csv",
+      "sha256": "b65071636765fc9619c51f490852d6c3c15e35b02b292cd26c9a6870d8ad226b",
+      "rows": 4780
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_bp.csv",
+      "sha256": "3ff044976e0f846f6c12c3c6cba335737ffe56875755d5f653c2db94087eb4db",
+      "rows": 8421
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_matches.csv",
+      "sha256": "f7263edc96ced88dd76196e8a9bc0cc73c66e35dbc1e1dfc298958b1a2444be0",
+      "rows": 111
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_battles.csv",
+      "sha256": "44f0cdaf463f23592433cb1434f34e7cda4c07c984b1804e867b2444fae5a405",
+      "rows": 453
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_players.csv",
+      "sha256": "28cea9fe1e8c9bb765f1736e68b2bd41596cc477a03a341212f12b822ee0bee3",
+      "rows": 4530
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_bp.csv",
+      "sha256": "094ef03c4aecaf7f16d31c9278b99ad7e32a3a31fc0d93e6fa52eace74d5fd5f",
+      "rows": 8116
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_matches.csv",
+      "sha256": "c18f3802e0c9fe565d0703bbfea475aa4effc5e93c68db118d9c89612e884fd4",
+      "rows": 109
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_battles.csv",
+      "sha256": "b360dcfc778dadf28bdd4e8ff0dc095b8485813fbcd8fa237d0817ca28d24d13",
+      "rows": 446
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_players.csv",
+      "sha256": "207a041d2390dbc165bf0b20c65e4e66c98a1b0f64c2ceb554c5be4732821d27",
+      "rows": 4460
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_bp.csv",
+      "sha256": "7bf1ee41c125777caa797d09849f138cedf5f927242e70691025179cb522912d",
+      "rows": 7974
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_matches.csv",
+      "sha256": "a01a2c7db579c2e4bb789bc683842e9b20f774e38759dfa0a9cbb23858fc014b",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_battles.csv",
+      "sha256": "55ee7b74668e186b076d428a64b3d4acb26e51741863bc93cc3491bd090bb892",
+      "rows": 472
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_players.csv",
+      "sha256": "21e9df74dd9bd8ed32b0b6afa29b385464a0452d58281c2ff21da72d93c128b2",
+      "rows": 4720
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_bp.csv",
+      "sha256": "8f9a46da1d67a2dc182baf9494d307b2760a302a35612e1822d2e107bcf33bb5",
+      "rows": 8442
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_matches.csv",
+      "sha256": "911cd39874d1b5d01ba05e1890ed10db10aa829bf7b9db95125cc2b7789ede7c",
+      "rows": 53
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_battles.csv",
+      "sha256": "28b2bbff6c0de5b4d240b64d4b192dc0364bd21bb6bce42d4699945f6d7b91fd",
+      "rows": 240
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_players.csv",
+      "sha256": "5f9f6c60713893947e523967b8380adfb2cef5f3c9a852aeb619c1b0c9e622c1",
+      "rows": 2400
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_bp.csv",
+      "sha256": "27a24e24e7f3a24a8f6385369c9a55925a70de20e923f83aead0bcf225481224",
+      "rows": 4700
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_matches.csv",
+      "sha256": "c0c1a540e5d751258fa7d7edff43b07a4afb7d35a34a76c831bd00194ce6eedf",
+      "rows": 19
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_battles.csv",
+      "sha256": "829a888804075e89c601583e77929aa0ecfcd10a0918fdb2d496573e64505c05",
+      "rows": 71
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_players.csv",
+      "sha256": "133a66306ecce2b8475422c24ba3ac1b45c6c4378da11005c4e624eb34e5e18c",
+      "rows": 710
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_bp.csv",
+      "sha256": "c08d7a0a5853fbcc8fb88988149ba24706c52344c65961eac09f03d403cb253b",
+      "rows": 1420
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_matches.csv",
+      "sha256": "d73b581073e874051b3d801ae68de0cb17419e6c2d75cde9cdd86c3b375adaa5",
+      "rows": 117
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_battles.csv",
+      "sha256": "b13f5b0c139f7e37c238a59bfdcf6f16d6100d5b84736ce4dfbb16838e13d331",
+      "rows": 493
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_players.csv",
+      "sha256": "544dcb7fda4c6f3d0bd357b1886233eca51c20c459f44b1f8f668742a82ad158",
+      "rows": 4930
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_bp.csv",
+      "sha256": "7143a8421ae4e835acc3ab2c141f600ad5848c2e522f68a9cce07073f3924611",
+      "rows": 9820
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_matches.csv",
+      "sha256": "868c7e372ea201d76608758bca446ffd6fc4603f1c9ee6850a4d9832a2805e90",
+      "rows": 105
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_battles.csv",
+      "sha256": "da946fb1bb05ef6c3ac2004df116ae381d941b9f24f0ba08555b94f1f946c3b1",
+      "rows": 435
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_players.csv",
+      "sha256": "9e97d979cb51db769a11d626bafa0548e13ae21d41f9343ff5244e86ea290402",
+      "rows": 4350
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_bp.csv",
+      "sha256": "90d00d9779a4fdf9f69bf36474430f50b42b64a238c749b1c69f3a6097f1c38b",
+      "rows": 8672
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_matches.csv",
+      "sha256": "872110b3797e646cd515faba209c9a5e8de6ba1404a654cfa21c7512588ce25c",
+      "rows": 47
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_battles.csv",
+      "sha256": "dfb7c541b61b2f4a2ee0cadc335a8e400e70b3a0d4f02a39fcf8e614f679c567",
+      "rows": 218
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_players.csv",
+      "sha256": "a4b338157040cd22dad7c9624b5978673d93a74f7a1745698b866ff0757fa776",
+      "rows": 2180
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_bp.csv",
+      "sha256": "a0daa843ee35e82276fb725ad2a3910967f82c3c12c8eadaa07fa5af1d83067b",
+      "rows": 4308
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_matches.csv",
+      "sha256": "b0bf89b25bb07b4c175e4a2fa5557dd11424b7027f59a35a526143abf7bcd842",
+      "rows": 18
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_battles.csv",
+      "sha256": "f844d6b294aae9f604c33bfdc23ae925c6afc18226c46e2b417fa49f58e068e4",
+      "rows": 89
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_players.csv",
+      "sha256": "27f3b40242ad3f76f8d22d70076b8d5caffdb34b3eaf27524dedba791565a66d",
+      "rows": 890
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_bp.csv",
+      "sha256": "115852ca17ec8f349313c56f3b9cbd96baff14267d769d2c85737ca5bb0c4f9c",
+      "rows": 1743
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_matches.csv",
+      "sha256": "bbe11a9d338061b818348d51402ff8da2dd286647756d19eca74f246d4e9595c",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_battles.csv",
+      "sha256": "575cbc8a71f183bc27b446184009607f86fc557900fa360ccb9bf9ce9d2256c8",
+      "rows": 468
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_players.csv",
+      "sha256": "a1b3270491f931d4bb1d71f8baa501399cfcf3cf5773ff55b3553afd89660f75",
+      "rows": 4680
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_bp.csv",
+      "sha256": "cddeb9850c52c496dec59d60daeec97cac7dc1103b9d58e992418eda9764ee5c",
+      "rows": 9334
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_matches.csv",
+      "sha256": "e1aad356763b7df23825804ae535885de1bbf4b69c0bd12e4c13475fd22e01ee",
+      "rows": 16
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_battles.csv",
+      "sha256": "cded03dd3a22f42ba88807aa90f974f677ba2fa6a59734dcbb84a00c495f9cfd",
+      "rows": 89
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_players.csv",
+      "sha256": "ddf5c97806a8d9b14bacabc67e4d77aacf96770c117ea5b0f40f4bda78538629",
+      "rows": 890
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_bp.csv",
+      "sha256": "f7ec2293bb88c931d69a7d1ed80acd916cc4b44b4a3d3a346cfeacb604a4ce45",
+      "rows": 1753
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_matches.csv",
+      "sha256": "453ff14a0b599f8d70e60ec22a34a7126188bf5c88bbb10eb4763bb626abb4d0",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_battles.csv",
+      "sha256": "67a0545871d5be15f88f3a2d3140b8a90a1a7ee009f4392a6ab3d975a7e1aa78",
+      "rows": 459
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_players.csv",
+      "sha256": "d3fb4ee364072b31852f4748944b9e62a7d586650cae3627de317b9ee00afd0e",
+      "rows": 4590
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_bp.csv",
+      "sha256": "02119ad9e51dc3d729a8e84f072e07871c2bf1ad5f82a5f82de1ef7f8cac21ab",
+      "rows": 9114
+    }
+  ],
+  "catalog": "34975e11d6759e09a4fd8900c689f47fda25a489d459641e25450f18a07e2e34",
+  "builder": {
+    "path": "outputs/kpl-bp-system/src/kpl_bp/dataset_v8_1.py",
+    "sha256": "e58353ee57b622930012a5dd064ddcea601d7b841606fdf37ddf3dd691b58f6d"
+  },
+  "frozen": [
+    {
+      "path": "config/benchmark_protocol_v1.json",
+      "sha256": "ea7f89e5834e98e00622eafd4a6d94ba6d6d632595e90a6647ede24ff41c91e3"
+    },
+    {
+      "path": "config/hero_catalog_v6.json",
+      "sha256": "acbf9e75125c382e6e96f6b564738145397d59fb08bccb694af3cbc79b9e1a47"
+    },
+    {
+      "path": "config/prediction_protocol_v4.json",
+      "sha256": "7b7d759f29e012111e7bc849c9049874d01f97f5aee5705bf22b2b42e906f350"
+    },
+    {
+      "path": "config/prediction_protocol_v5.json",
+      "sha256": "3b9930fd2a80c40dfa5d07ecabf9e446cddf041e44d109821f02d8638749e0b5"
+    },
+    {
+      "path": "config/prediction_v4_model.json",
+      "sha256": "4b717cc6be31ba76acdeddc9ebc82f51dfc74d3298b8c4733dd349a581a85318"
+    },
+    {
+      "path": "config/prediction_v5_model.json",
+      "sha256": "f7b8fda9b30d75a33066a8a23912af1b18d04ba18687cf781088a94d6f2b9e98"
+    },
+    {
+      "path": "outputs/bp-benchmark-v1/cases.json",
+      "sha256": "1336b596d39a317dbcbc9aba1c1a8188d280275239d6c99e1d0753864b347180"
+    },
+    {
+      "path": "outputs/bp-benchmark-v1/results.json",
+      "sha256": "235e7185de2a08a821596242c364e4d6eafd063e01fa7fb4f37d9801afd50d2b"
+    },
+    {
+      "path": "outputs/bp-benchmark-v2-verified/results.json",
+      "sha256": "8f1b636623d5f98a8e746d5161afb4472fad68a8dc223156684754f355bd11dc"
+    },
+    {
+      "path": "outputs/bp-benchmark-v2-verified/state_results.json",
+      "sha256": "c1266483ec0ab4e6c448a6c8e1f827f7f0d8d9fadc473d11bb425766c6eddb60"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_battles.csv",
+      "sha256": "74e2298569b70b06b89546aece4b2d0c59422df0496262fe815059bd2a5eb231",
+      "rows": 428
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_bp.csv",
+      "sha256": "848c00f76c309c0ca318364a70154bb2c0817704213055626a2d1433d3d04024",
+      "rows": 7685
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_matches.csv",
+      "sha256": "70fb7b43423f69bdb2d6589bc427812e755751b975311c100a0239067e6512fe",
+      "rows": 107
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_players.csv",
+      "sha256": "fb1ad81e776896dff0cb58fc6320006f45cf0749b482d50d4436d07b4b54925d",
+      "rows": 4280
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_battles.csv",
+      "sha256": "0b913ada69fcf260ad252b8f6a066a3d14c45d800ea00719f78ebd9e69c8f9f7",
+      "rows": 463
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_bp.csv",
+      "sha256": "5ccd0b97242ed8ee7c93a30a45c28aefe58738ba70fed80813ede4e0bf55e678",
+      "rows": 8244
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_matches.csv",
+      "sha256": "e77cd4a8a5a13bcc5856d2b3cb4add0ee37c058c60344a3bbbddde1ba552bd61",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_players.csv",
+      "sha256": "a919ddbbf2e6ef5d04673b4b8441f3d93b693d10a900ef594ab3c9b660a099e3",
+      "rows": 4630
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_battles.csv",
+      "sha256": "9494b4ad08db8f76b3da50046168a3153d5e73b01a8c267fd454d43ebe4d49b8",
+      "rows": 478
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_bp.csv",
+      "sha256": "3ff044976e0f846f6c12c3c6cba335737ffe56875755d5f653c2db94087eb4db",
+      "rows": 8421
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_matches.csv",
+      "sha256": "426195909251db50ab70dfaf3e99a3515ee407d666beada8a5f3b5e337ad5d56",
+      "rows": 111
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_players.csv",
+      "sha256": "b65071636765fc9619c51f490852d6c3c15e35b02b292cd26c9a6870d8ad226b",
+      "rows": 4780
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_battles.csv",
+      "sha256": "44f0cdaf463f23592433cb1434f34e7cda4c07c984b1804e867b2444fae5a405",
+      "rows": 453
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_bp.csv",
+      "sha256": "094ef03c4aecaf7f16d31c9278b99ad7e32a3a31fc0d93e6fa52eace74d5fd5f",
+      "rows": 8116
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_matches.csv",
+      "sha256": "f7263edc96ced88dd76196e8a9bc0cc73c66e35dbc1e1dfc298958b1a2444be0",
+      "rows": 111
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_players.csv",
+      "sha256": "28cea9fe1e8c9bb765f1736e68b2bd41596cc477a03a341212f12b822ee0bee3",
+      "rows": 4530
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_battles.csv",
+      "sha256": "b360dcfc778dadf28bdd4e8ff0dc095b8485813fbcd8fa237d0817ca28d24d13",
+      "rows": 446
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_bp.csv",
+      "sha256": "7bf1ee41c125777caa797d09849f138cedf5f927242e70691025179cb522912d",
+      "rows": 7974
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_matches.csv",
+      "sha256": "c18f3802e0c9fe565d0703bbfea475aa4effc5e93c68db118d9c89612e884fd4",
+      "rows": 109
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_players.csv",
+      "sha256": "207a041d2390dbc165bf0b20c65e4e66c98a1b0f64c2ceb554c5be4732821d27",
+      "rows": 4460
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_battles.csv",
+      "sha256": "55ee7b74668e186b076d428a64b3d4acb26e51741863bc93cc3491bd090bb892",
+      "rows": 472
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_bp.csv",
+      "sha256": "8f9a46da1d67a2dc182baf9494d307b2760a302a35612e1822d2e107bcf33bb5",
+      "rows": 8442
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_matches.csv",
+      "sha256": "a01a2c7db579c2e4bb789bc683842e9b20f774e38759dfa0a9cbb23858fc014b",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_players.csv",
+      "sha256": "21e9df74dd9bd8ed32b0b6afa29b385464a0452d58281c2ff21da72d93c128b2",
+      "rows": 4720
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_battles.csv",
+      "sha256": "28b2bbff6c0de5b4d240b64d4b192dc0364bd21bb6bce42d4699945f6d7b91fd",
+      "rows": 240
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_bp.csv",
+      "sha256": "27a24e24e7f3a24a8f6385369c9a55925a70de20e923f83aead0bcf225481224",
+      "rows": 4700
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_matches.csv",
+      "sha256": "911cd39874d1b5d01ba05e1890ed10db10aa829bf7b9db95125cc2b7789ede7c",
+      "rows": 53
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_players.csv",
+      "sha256": "5f9f6c60713893947e523967b8380adfb2cef5f3c9a852aeb619c1b0c9e622c1",
+      "rows": 2400
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_battles.csv",
+      "sha256": "829a888804075e89c601583e77929aa0ecfcd10a0918fdb2d496573e64505c05",
+      "rows": 71
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_bp.csv",
+      "sha256": "c08d7a0a5853fbcc8fb88988149ba24706c52344c65961eac09f03d403cb253b",
+      "rows": 1420
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_matches.csv",
+      "sha256": "c0c1a540e5d751258fa7d7edff43b07a4afb7d35a34a76c831bd00194ce6eedf",
+      "rows": 19
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_players.csv",
+      "sha256": "133a66306ecce2b8475422c24ba3ac1b45c6c4378da11005c4e624eb34e5e18c",
+      "rows": 710
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_battles.csv",
+      "sha256": "b13f5b0c139f7e37c238a59bfdcf6f16d6100d5b84736ce4dfbb16838e13d331",
+      "rows": 493
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_bp.csv",
+      "sha256": "7143a8421ae4e835acc3ab2c141f600ad5848c2e522f68a9cce07073f3924611",
+      "rows": 9820
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_matches.csv",
+      "sha256": "d73b581073e874051b3d801ae68de0cb17419e6c2d75cde9cdd86c3b375adaa5",
+      "rows": 117
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_players.csv",
+      "sha256": "544dcb7fda4c6f3d0bd357b1886233eca51c20c459f44b1f8f668742a82ad158",
+      "rows": 4930
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_battles.csv",
+      "sha256": "da946fb1bb05ef6c3ac2004df116ae381d941b9f24f0ba08555b94f1f946c3b1",
+      "rows": 435
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_bp.csv",
+      "sha256": "90d00d9779a4fdf9f69bf36474430f50b42b64a238c749b1c69f3a6097f1c38b",
+      "rows": 8672
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_matches.csv",
+      "sha256": "868c7e372ea201d76608758bca446ffd6fc4603f1c9ee6850a4d9832a2805e90",
+      "rows": 105
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_players.csv",
+      "sha256": "9e97d979cb51db769a11d626bafa0548e13ae21d41f9343ff5244e86ea290402",
+      "rows": 4350
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_battles.csv",
+      "sha256": "dfb7c541b61b2f4a2ee0cadc335a8e400e70b3a0d4f02a39fcf8e614f679c567",
+      "rows": 218
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_bp.csv",
+      "sha256": "a0daa843ee35e82276fb725ad2a3910967f82c3c12c8eadaa07fa5af1d83067b",
+      "rows": 4308
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_matches.csv",
+      "sha256": "872110b3797e646cd515faba209c9a5e8de6ba1404a654cfa21c7512588ce25c",
+      "rows": 47
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_players.csv",
+      "sha256": "a4b338157040cd22dad7c9624b5978673d93a74f7a1745698b866ff0757fa776",
+      "rows": 2180
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_battles.csv",
+      "sha256": "f844d6b294aae9f604c33bfdc23ae925c6afc18226c46e2b417fa49f58e068e4",
+      "rows": 89
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_bp.csv",
+      "sha256": "115852ca17ec8f349313c56f3b9cbd96baff14267d769d2c85737ca5bb0c4f9c",
+      "rows": 1743
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_matches.csv",
+      "sha256": "b0bf89b25bb07b4c175e4a2fa5557dd11424b7027f59a35a526143abf7bcd842",
+      "rows": 18
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_players.csv",
+      "sha256": "27f3b40242ad3f76f8d22d70076b8d5caffdb34b3eaf27524dedba791565a66d",
+      "rows": 890
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_battles.csv",
+      "sha256": "575cbc8a71f183bc27b446184009607f86fc557900fa360ccb9bf9ce9d2256c8",
+      "rows": 468
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_bp.csv",
+      "sha256": "cddeb9850c52c496dec59d60daeec97cac7dc1103b9d58e992418eda9764ee5c",
+      "rows": 9334
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_matches.csv",
+      "sha256": "bbe11a9d338061b818348d51402ff8da2dd286647756d19eca74f246d4e9595c",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_players.csv",
+      "sha256": "a1b3270491f931d4bb1d71f8baa501399cfcf3cf5773ff55b3553afd89660f75",
+      "rows": 4680
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_battles.csv",
+      "sha256": "cded03dd3a22f42ba88807aa90f974f677ba2fa6a59734dcbb84a00c495f9cfd",
+      "rows": 89
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_bp.csv",
+      "sha256": "f7ec2293bb88c931d69a7d1ed80acd916cc4b44b4a3d3a346cfeacb604a4ce45",
+      "rows": 1753
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_matches.csv",
+      "sha256": "e1aad356763b7df23825804ae535885de1bbf4b69c0bd12e4c13475fd22e01ee",
+      "rows": 16
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_players.csv",
+      "sha256": "ddf5c97806a8d9b14bacabc67e4d77aacf96770c117ea5b0f40f4bda78538629",
+      "rows": 890
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_battles.csv",
+      "sha256": "67a0545871d5be15f88f3a2d3140b8a90a1a7ee009f4392a6ab3d975a7e1aa78",
+      "rows": 459
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_bp.csv",
+      "sha256": "02119ad9e51dc3d729a8e84f072e07871c2bf1ad5f82a5f82de1ef7f8cac21ab",
+      "rows": 9114
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_matches.csv",
+      "sha256": "453ff14a0b599f8d70e60ec22a34a7126188bf5c88bbb10eb4763bb626abb4d0",
+      "rows": 110
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_players.csv",
+      "sha256": "d3fb4ee364072b31852f4748944b9e62a7d586650cae3627de317b9ee00afd0e",
+      "rows": 4590
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/benchmark.py",
+      "sha256": "f50374785714cbc57e531b3c07c3a6de363852bee2a7cda44c3629d374ef85a3"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/catalog_v6.py",
+      "sha256": "7bbba7904b69f3c356790bce10a95b4248975e643a999b6edc12c5c319834444"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/live_recommender.py",
+      "sha256": "dbde9fee176d6eb99e5777bab465eca19ffaf3cc4d51a2fd6638a09c61e9b037"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/prediction_v4.py",
+      "sha256": "5f68ed328623ab8ac6ee6ca8153cce0caaef91b1f92a61277868b7725e52ca4b"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/prediction_v5.py",
+      "sha256": "b2270719202cf7f6c29c28285dd19181effcf08f3c17ab79fa26066e41c27af3"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/strategy_v2.py",
+      "sha256": "278d3301438c8322026cf680f27a1307b4b453094e160a8cdd3117251217312b"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/strategy_v3.py",
+      "sha256": "3e4b744d08d8e8b2f735c09fbc40048ef2fb926814bb5e5da3812d7dd062c6f0"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/strategy_v4.py",
+      "sha256": "8a655c19254024d0b757232c8c7d43d79cab7578c50b6be856fa3cb58ebcf14f"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/strategy_v5.py",
+      "sha256": "1e19fa5fa374dd9ae1fbef353946a9439e0e874d3fead8182cce7db60f18647d"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/workspace_v6.py",
+      "sha256": "d10b21c2798ab26bdb5e73588b7d21660628cb91db318fb1bd49b13dfd4234bd"
+    },
+    {
+      "path": "scripts/evaluate_prediction_v4.py",
+      "sha256": "35351b7605aa665b07c42577a3d2edfa230f51c4276fa6f2e7493f692b18984d"
+    },
+    {
+      "path": "scripts/evaluate_prediction_v5.py",
+      "sha256": "4b584165a08946890b939eb31a87e357795ccdfc01de8a5f27ebfa9529c406dd"
+    },
+    {
+      "path": "scripts/evaluate_strategy_v2.py",
+      "sha256": "ebce07be1abc13b5cbb5100f4501eca72f6fd91add915b7a622fdf32534197f7"
+    },
+    {
+      "path": "scripts/evaluate_strategy_v3.py",
+      "sha256": "beb98e6e2936b31a078a825a270a9fb99d1deb718fd9bdef4f2b4bd10f93fd0f"
+    },
+    {
+      "path": "scripts/evaluate_workspace_v6.py",
+      "sha256": "b7e781851440c5c5ec486d99fec5afd6a62fdc4bd7c754eb270159ee8b6dd45e"
+    },
+    {
+      "path": "scripts/run_series_benchmark.py",
+      "sha256": "41656c5b6b5df43b06d936e499d527ca3c9f6354d39a424177665b69bbb02401"
+    },
+    {
+      "path": "scripts/train_prediction_v4.py",
+      "sha256": "bc1277b7bff9a041d7b0d5523e91de4113b4e09611810b9b744835687aeddf42"
+    },
+    {
+      "path": "scripts/train_prediction_v5.py",
+      "sha256": "527738989d4de7918d1f6a7f298796d8447d5bd10fbeb80265c4450ce714061e"
+    },
+    {
+      "path": "site/bp_user_lanes.json",
+      "sha256": "5e4d294d794c916dee3861004bc315d2de666b6a9b55400f9d03db2b146e5cba"
+    }
+  ],
+  "fingerprint": "f0403d34b8e6a1a3b98024987534ff8824dc6156efab6071a314b8e8b02fa9b2"
+}

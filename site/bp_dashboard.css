@@ -1,0 +1,73 @@
+body { min-width: 0; }
+.app > .top { grid-template-columns: minmax(0, 1fr) minmax(180px, auto) minmax(0, 1fr); }
+.app > .top .bans { flex-wrap: wrap; }
+.app > .workspace-nav > div { flex-wrap: wrap; justify-content: flex-end; }
+.app > .workspace-nav { padding-block: 8px; }
+.app > .main { min-width: 0; }
+.draft-board > .center, .main > .advice { min-width: 0; }
+.workspace-nav button, .analysis-controls button { font-size: 13px; }
+.advice .eyebrow, #analysis .eyebrow { display: none; }
+.compact-head, .compact-role { color: #bdcee1; }
+.compact-reason, .dashboard-data p { color: #d1ddeb; font-size: 12px; line-height: 1.5; }
+.compact-reason { margin: 4px 0; }
+.dashboard-caveat { color: #e9c88a; font-size: 12px; margin: 5px 0; }
+.dashboard-data, .dashboard-history { font-size: 13px; padding: 9px 0; }
+.dashboard-config { margin: 0 0 10px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+.dashboard-config p { margin: 4px 0; color: #d1ddeb; font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+.dashboard-config p:empty { display: none; }
+.dashboard-config #dashboardConfigMessage { color: #e9c88a; }
+#useThesisConfig[aria-pressed="true"] { border-color: #75b5e9; color: #c4e4ff; }
+.dashboard-data { margin-top: 10px; border-top: 1px solid var(--line); }
+.dashboard-data summary, .dashboard-history summary, #predictionReport summary { cursor: pointer; }
+.dashboard-data p { overflow-wrap: anywhere; }
+#dashboardHistoryTools { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+#analysisBody > .dashboard-focus { grid-column: 1 / -1; }
+.dashboard-focus > button { margin: 0 0 8px; }
+#analysisBody .rec p { font-size: 13px; color: #cbd9e9; overflow-wrap: anywhere; }
+#analysisBody .score { color: #e2c890; }
+#predictionReportBody p { line-height: 1.6; }
+#predictionReportBody details { margin: 10px 0; }
+.dashboard-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(135px, 100%), 1fr)); gap: 8px; }
+.dashboard-metrics > div { display: flex; flex-direction: column; gap: 6px; padding: 12px; background: #172b40; border: 1px solid var(--line); border-radius: 8px; }
+.dashboard-metrics strong { font-size: clamp(20px, 3vw, 28px); font-variant-numeric: tabular-nums; }
+.dashboard-metrics small { color: #bdcee1; }
+#predictionReport .review-table { overflow-x: auto; }
+.dashboard-series { padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; }
+.dashboard-series td:last-child { min-width: 210px; }
+
+@media (min-width: 1081px) {
+ body .app { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+ body .app:has(> .match-strip) { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
+ .app > .main { overflow-y: auto; }
+}
+
+@media (max-width: 1080px) {
+ body .app, body .app:has(> .match-strip) { height: auto; min-height: 100dvh; grid-template-rows: auto; grid-auto-rows: auto; grid-template-columns: minmax(0, 1fr); }
+ .app > .main { overflow: visible; grid-template-columns: minmax(0, 1fr); }
+ .app > .workspace-nav { gap: 10px; flex-wrap: wrap; }
+ .app > footer { position: sticky; bottom: 0; z-index: 3; flex-wrap: wrap; }
+ .app > footer #hint { flex: 1 1 220px; }
+ .app > footer #confirm { min-width: 78px; }
+}
+
+@media (max-width: 760px) {
+ body:has(> .app) { min-width: 0; }
+ .app > .top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+ .app > .top .status { grid-column: 1 / -1; grid-row: 1; }
+ .app > .workspace-nav > div { justify-content: flex-start; }
+ .app > .main .draft-board { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 0; }
+ .draft-board > .center { grid-row: 1; grid-column: 1 / -1; }
+ .draft-board > .players { grid-row: 2; }
+ .draft-board .player, .draft-board .red .player { display: flex; text-align: left; min-height: 50px; }
+ .draft-board .player .portrait { margin: 0; }
+ #tabs { flex-wrap: wrap; }
+ #analysis, #predictionReport { width: min(96vw, 1080px); padding: 14px; }
+ #analysis .analysis-head, #predictionReport .analysis-head { top: -14px; }
+ .analysis-controls select { max-width: 100%; }
+}
+
+@media (max-width: 520px) {
+ #setup .setup-teams { grid-template-columns: 1fr; }
+ .app > footer #hint { flex-basis: 100%; }
+ .app > footer #finish { justify-content: flex-end; }
+}

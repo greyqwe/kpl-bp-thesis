@@ -1,0 +1,760 @@
+{
+  "version": "kpl-player-history-v8.6",
+  "fingerprint": "179d5d223ba87c87882909128d4d6710b1366bb5e6bdddb84c0fdd146d7e12f7",
+  "baselineReproducedExactly": true,
+  "baseline": {
+    "all": {
+      "states": 3128,
+      "series": 45,
+      "failures": 3,
+      "hit1": 688,
+      "top1": 0.21723311546840962,
+      "hit3": 1413,
+      "top3": 0.4526143790849673,
+      "hit8": 2174,
+      "top8": 0.6944226579520699,
+      "microTop8": 0.6950127877237852
+    },
+    "ban": {
+      "states": 1840,
+      "series": 45,
+      "failures": 3,
+      "hit1": 437,
+      "top1": 0.2337777777777778,
+      "hit3": 887,
+      "top3": 0.48000000000000004,
+      "hit8": 1357,
+      "top8": 0.7352962962962964,
+      "microTop8": 0.7375
+    },
+    "single": {
+      "states": 736,
+      "series": 45,
+      "failures": 0,
+      "hit1": 192,
+      "top1": 0.2566666666666667,
+      "hit3": 389,
+      "top3": 0.5288888888888889,
+      "hit8": 588,
+      "top8": 0.7955555555555557,
+      "microTop8": 0.7989130434782609
+    },
+    "double": {
+      "states": 552,
+      "series": 45,
+      "failures": 0,
+      "hit1": 59,
+      "top1": 0.10950617283950616,
+      "hit3": 137,
+      "top3": 0.25962962962962965,
+      "hit8": 229,
+      "top8": 0.42333333333333334,
+      "microTop8": 0.4148550724637681
+    },
+    "pick": {
+      "states": 1288,
+      "series": 45,
+      "failures": 0,
+      "hit1": 251,
+      "top1": 0.19359788359788363,
+      "hit3": 526,
+      "top3": 0.4134920634920636,
+      "hit8": 817,
+      "top8": 0.6360317460317463,
+      "microTop8": 0.6343167701863354
+    }
+  },
+  "updated": {
+    "all": {
+      "states": 3128,
+      "series": 45,
+      "failures": 3,
+      "hit1": 695,
+      "top1": 0.2193681917211329,
+      "hit3": 1414,
+      "top3": 0.4537254901960783,
+      "hit8": 2165,
+      "top8": 0.6915032679738565,
+      "microTop8": 0.6921355498721228
+    },
+    "ban": {
+      "states": 1840,
+      "series": 45,
+      "failures": 3,
+      "hit1": 445,
+      "top1": 0.23800000000000004,
+      "hit3": 886,
+      "top3": 0.48214814814814827,
+      "hit8": 1345,
+      "top8": 0.729148148148148,
+      "microTop8": 0.7309782608695652
+    },
+    "single": {
+      "states": 736,
+      "series": 45,
+      "failures": 0,
+      "hit1": 191,
+      "top1": 0.25648148148148153,
+      "hit3": 392,
+      "top3": 0.5299074074074074,
+      "hit8": 594,
+      "top8": 0.8037962962962965,
+      "microTop8": 0.8070652173913043
+    },
+    "double": {
+      "states": 552,
+      "series": 45,
+      "failures": 0,
+      "hit1": 59,
+      "top1": 0.10777777777777776,
+      "hit3": 136,
+      "top3": 0.25740740740740753,
+      "hit8": 226,
+      "top8": 0.41629629629629633,
+      "microTop8": 0.40942028985507245
+    },
+    "pick": {
+      "states": 1288,
+      "series": 45,
+      "failures": 0,
+      "hit1": 250,
+      "top1": 0.19275132275132278,
+      "hit3": 528,
+      "top3": 0.41312169312169306,
+      "hit8": 820,
+      "top8": 0.6377248677248678,
+      "microTop8": 0.6366459627329193
+    }
+  },
+  "deltaTop8": -0.0029193899782133936,
+  "deltaInterval95": [
+    -0.011612200435729842,
+    0.005163398692810458
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "prior_day_rolling": {
+        "all": {
+          "states": 1088,
+          "series": 16,
+          "failures": 2,
+          "hit1": 221,
+          "top1": 0.20147058823529412,
+          "hit3": 479,
+          "top3": 0.4464460784313725,
+          "hit8": 736,
+          "top8": 0.6754901960784313,
+          "microTop8": 0.6764705882352942
+        },
+        "ban": {
+          "states": 640,
+          "series": 16,
+          "failures": 2,
+          "hit1": 139,
+          "top1": 0.21489583333333334,
+          "hit3": 296,
+          "top3": 0.4638541666666668,
+          "hit8": 461,
+          "top8": 0.7132291666666667,
+          "microTop8": 0.7203125
+        },
+        "single": {
+          "states": 256,
+          "series": 16,
+          "failures": 0,
+          "hit1": 62,
+          "top1": 0.24166666666666664,
+          "hit3": 134,
+          "top3": 0.5369791666666667,
+          "hit8": 193,
+          "top8": 0.75703125,
+          "microTop8": 0.75390625
+        },
+        "double": {
+          "states": 192,
+          "series": 16,
+          "failures": 0,
+          "hit1": 20,
+          "top1": 0.103125,
+          "hit3": 49,
+          "top3": 0.2677083333333334,
+          "hit8": 82,
+          "top8": 0.44097222222222215,
+          "microTop8": 0.4270833333333333
+        },
+        "pick": {
+          "states": 448,
+          "series": 16,
+          "failures": 0,
+          "hit1": 82,
+          "top1": 0.18229166666666666,
+          "hit3": 183,
+          "top3": 0.42157738095238095,
+          "hit8": 275,
+          "top8": 0.621577380952381,
+          "microTop8": 0.6138392857142857
+        }
+      },
+      "extended_player_history": {
+        "all": {
+          "states": 1088,
+          "series": 16,
+          "failures": 2,
+          "hit1": 230,
+          "top1": 0.208578431372549,
+          "hit3": 476,
+          "top3": 0.4441789215686275,
+          "hit8": 730,
+          "top8": 0.6708946078431371,
+          "microTop8": 0.6709558823529411
+        },
+        "ban": {
+          "states": 640,
+          "series": 16,
+          "failures": 2,
+          "hit1": 145,
+          "top1": 0.22270833333333337,
+          "hit3": 297,
+          "top3": 0.46760416666666665,
+          "hit8": 455,
+          "top8": 0.7054166666666667,
+          "microTop8": 0.7109375
+        },
+        "single": {
+          "states": 256,
+          "series": 16,
+          "failures": 0,
+          "hit1": 64,
+          "top1": 0.24791666666666665,
+          "hit3": 133,
+          "top3": 0.5294270833333333,
+          "hit8": 195,
+          "top8": 0.7653645833333333,
+          "microTop8": 0.76171875
+        },
+        "double": {
+          "states": 192,
+          "series": 16,
+          "failures": 0,
+          "hit1": 21,
+          "top1": 0.10902777777777778,
+          "hit3": 46,
+          "top3": 0.2524305555555556,
+          "hit8": 80,
+          "top8": 0.429861111111111,
+          "microTop8": 0.4166666666666667
+        },
+        "pick": {
+          "states": 448,
+          "series": 16,
+          "failures": 0,
+          "hit1": 85,
+          "top1": 0.18839285714285714,
+          "hit3": 179,
+          "top3": 0.4107142857142857,
+          "hit8": 275,
+          "top8": 0.6215773809523808,
+          "microTop8": 0.6138392857142857
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "prior_day_rolling": {
+        "all": {
+          "states": 1088,
+          "series": 16,
+          "failures": 1,
+          "hit1": 243,
+          "top1": 0.22169117647058825,
+          "hit3": 490,
+          "top3": 0.45189950980392163,
+          "hit8": 770,
+          "top8": 0.7075367647058822,
+          "microTop8": 0.7077205882352942
+        },
+        "ban": {
+          "states": 640,
+          "series": 16,
+          "failures": 1,
+          "hit1": 156,
+          "top1": 0.24124999999999996,
+          "hit3": 307,
+          "top3": 0.4795833333333335,
+          "hit8": 488,
+          "top8": 0.7615625,
+          "microTop8": 0.7625
+        },
+        "single": {
+          "states": 256,
+          "series": 16,
+          "failures": 0,
+          "hit1": 64,
+          "top1": 0.24713541666666672,
+          "hit3": 133,
+          "top3": 0.5197916666666667,
+          "hit8": 206,
+          "top8": 0.8015625,
+          "microTop8": 0.8046875
+        },
+        "double": {
+          "states": 192,
+          "series": 16,
+          "failures": 0,
+          "hit1": 23,
+          "top1": 0.12256944444444444,
+          "hit3": 50,
+          "top3": 0.26909722222222227,
+          "hit8": 76,
+          "top8": 0.4020833333333333,
+          "microTop8": 0.3958333333333333
+        },
+        "pick": {
+          "states": 448,
+          "series": 16,
+          "failures": 0,
+          "hit1": 87,
+          "top1": 0.19374999999999998,
+          "hit3": 183,
+          "top3": 0.41235119047619045,
+          "hit8": 282,
+          "top8": 0.630357142857143,
+          "microTop8": 0.6294642857142857
+        }
+      },
+      "extended_player_history": {
+        "all": {
+          "states": 1088,
+          "series": 16,
+          "failures": 1,
+          "hit1": 243,
+          "top1": 0.2223651960784314,
+          "hit3": 495,
+          "top3": 0.45710784313725494,
+          "hit8": 774,
+          "top8": 0.7110906862745096,
+          "microTop8": 0.7113970588235294
+        },
+        "ban": {
+          "states": 640,
+          "series": 16,
+          "failures": 1,
+          "hit1": 159,
+          "top1": 0.24697916666666667,
+          "hit3": 309,
+          "top3": 0.48531250000000004,
+          "hit8": 487,
+          "top8": 0.7601041666666666,
+          "microTop8": 0.7609375
+        },
+        "single": {
+          "states": 256,
+          "series": 16,
+          "failures": 0,
+          "hit1": 62,
+          "top1": 0.24166666666666667,
+          "hit3": 134,
+          "top3": 0.5213541666666666,
+          "hit8": 213,
+          "top8": 0.8299479166666666,
+          "microTop8": 0.83203125
+        },
+        "double": {
+          "states": 192,
+          "series": 16,
+          "failures": 0,
+          "hit1": 22,
+          "top1": 0.11458333333333333,
+          "hit3": 52,
+          "top3": 0.2774305555555556,
+          "hit8": 74,
+          "top8": 0.38923611111111106,
+          "microTop8": 0.3854166666666667
+        },
+        "pick": {
+          "states": 448,
+          "series": 16,
+          "failures": 0,
+          "hit1": 84,
+          "top1": 0.18720238095238095,
+          "hit3": 186,
+          "top3": 0.4168154761904762,
+          "hit8": 287,
+          "top8": 0.6410714285714286,
+          "microTop8": 0.640625
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "prior_day_rolling": {
+        "all": {
+          "states": 952,
+          "series": 13,
+          "failures": 0,
+          "hit1": 224,
+          "top1": 0.2311463046757164,
+          "hit3": 444,
+          "top3": 0.4610859728506788,
+          "hit8": 668,
+          "top8": 0.7015837104072399,
+          "microTop8": 0.7016806722689075
+        },
+        "ban": {
+          "states": 560,
+          "series": 13,
+          "failures": 0,
+          "hit1": 142,
+          "top1": 0.2478205128205128,
+          "hit3": 284,
+          "top3": 0.5003846153846154,
+          "hit8": 408,
+          "top8": 0.7301282051282052,
+          "microTop8": 0.7285714285714285
+        },
+        "single": {
+          "states": 224,
+          "series": 13,
+          "failures": 0,
+          "hit1": 66,
+          "top1": 0.2868589743589744,
+          "hit3": 122,
+          "top3": 0.5301282051282051,
+          "hit8": 189,
+          "top8": 0.835576923076923,
+          "microTop8": 0.84375
+        },
+        "double": {
+          "states": 168,
+          "series": 13,
+          "failures": 0,
+          "hit1": 16,
+          "top1": 0.10128205128205127,
+          "hit3": 38,
+          "top3": 0.23803418803418805,
+          "hit8": 71,
+          "top8": 0.4277777777777778,
+          "microTop8": 0.4226190476190476
+        },
+        "pick": {
+          "states": 392,
+          "series": 13,
+          "failures": 0,
+          "hit1": 82,
+          "top1": 0.2073260073260073,
+          "hit3": 160,
+          "top3": 0.40494505494505495,
+          "hit8": 260,
+          "top8": 0.6608058608058608,
+          "microTop8": 0.6632653061224489
+        }
+      },
+      "extended_player_history": {
+        "all": {
+          "states": 952,
+          "series": 13,
+          "failures": 0,
+          "hit1": 222,
+          "top1": 0.2289592760180995,
+          "hit3": 443,
+          "top3": 0.46131221719457016,
+          "hit8": 661,
+          "top8": 0.6927601809954751,
+          "microTop8": 0.694327731092437
+        },
+        "ban": {
+          "states": 560,
+          "series": 13,
+          "failures": 0,
+          "hit1": 141,
+          "top1": 0.24576923076923077,
+          "hit3": 280,
+          "top3": 0.49615384615384606,
+          "hit8": 403,
+          "top8": 0.7202564102564103,
+          "microTop8": 0.7196428571428571
+        },
+        "single": {
+          "states": 224,
+          "series": 13,
+          "failures": 0,
+          "hit1": 65,
+          "top1": 0.28525641025641024,
+          "hit3": 125,
+          "top3": 0.541025641025641,
+          "hit8": 186,
+          "top8": 0.8189102564102563,
+          "microTop8": 0.8303571428571429
+        },
+        "double": {
+          "states": 168,
+          "series": 13,
+          "failures": 0,
+          "hit1": 16,
+          "top1": 0.09786324786324786,
+          "hit3": 38,
+          "top3": 0.2388888888888889,
+          "hit8": 72,
+          "top8": 0.4329059829059829,
+          "microTop8": 0.42857142857142855
+        },
+        "pick": {
+          "states": 392,
+          "series": 13,
+          "failures": 0,
+          "hit1": 81,
+          "top1": 0.2049450549450549,
+          "hit3": 163,
+          "top3": 0.4115384615384615,
+          "hit8": 258,
+          "top8": 0.6534798534798535,
+          "microTop8": 0.6581632653061225
+        }
+      }
+    }
+  ],
+  "small30": {
+    "baseline": {
+      "all": {
+        "states": 30,
+        "series": 24,
+        "failures": 0,
+        "hit1": 8,
+        "top1": 0.25,
+        "hit3": 15,
+        "top3": 0.5,
+        "hit8": 19,
+        "top8": 0.625,
+        "microTop8": 0.6333333333333333
+      },
+      "ban": {
+        "states": 10,
+        "series": 8,
+        "failures": 0,
+        "hit1": 5,
+        "top1": 0.4583333333333333,
+        "hit3": 7,
+        "top3": 0.7083333333333333,
+        "hit8": 7,
+        "top8": 0.7083333333333333,
+        "microTop8": 0.7
+      },
+      "single": {
+        "states": 10,
+        "series": 10,
+        "failures": 0,
+        "hit1": 3,
+        "top1": 0.3,
+        "hit3": 7,
+        "top3": 0.7,
+        "hit8": 8,
+        "top8": 0.8,
+        "microTop8": 0.8
+      },
+      "double": {
+        "states": 10,
+        "series": 10,
+        "failures": 0,
+        "hit1": 0,
+        "top1": 0.0,
+        "hit3": 1,
+        "top3": 0.1,
+        "hit8": 4,
+        "top8": 0.4,
+        "microTop8": 0.4
+      },
+      "pick": {
+        "states": 20,
+        "series": 18,
+        "failures": 0,
+        "hit1": 3,
+        "top1": 0.1388888888888889,
+        "hit3": 8,
+        "top3": 0.3888888888888889,
+        "hit8": 12,
+        "top8": 0.5833333333333334,
+        "microTop8": 0.6
+      }
+    },
+    "expanded": {
+      "all": {
+        "states": 30,
+        "series": 24,
+        "failures": 0,
+        "hit1": 7,
+        "top1": 0.23958333333333334,
+        "hit3": 15,
+        "top3": 0.5,
+        "hit8": 21,
+        "top8": 0.6770833333333334,
+        "microTop8": 0.7
+      },
+      "ban": {
+        "states": 10,
+        "series": 8,
+        "failures": 0,
+        "hit1": 4,
+        "top1": 0.41666666666666663,
+        "hit3": 7,
+        "top3": 0.7083333333333333,
+        "hit8": 8,
+        "top8": 0.75,
+        "microTop8": 0.8
+      },
+      "single": {
+        "states": 10,
+        "series": 10,
+        "failures": 0,
+        "hit1": 3,
+        "top1": 0.3,
+        "hit3": 7,
+        "top3": 0.7,
+        "hit8": 8,
+        "top8": 0.8,
+        "microTop8": 0.8
+      },
+      "double": {
+        "states": 10,
+        "series": 10,
+        "failures": 0,
+        "hit1": 0,
+        "top1": 0.0,
+        "hit3": 1,
+        "top3": 0.1,
+        "hit8": 5,
+        "top8": 0.5,
+        "microTop8": 0.5
+      },
+      "pick": {
+        "states": 20,
+        "series": 18,
+        "failures": 0,
+        "hit1": 3,
+        "top1": 0.1388888888888889,
+        "hit3": 8,
+        "top3": 0.3888888888888889,
+        "hit8": 13,
+        "top8": 0.6388888888888888,
+        "microTop8": 0.65
+      }
+    }
+  },
+  "sourceAudit": {
+    "observations": 52680,
+    "games": 5268,
+    "fromDate": "2022-02-09",
+    "throughDate": "2026-09-12",
+    "perYear": {
+      "2022": 8910,
+      "2023": 9060,
+      "2024": 12090,
+      "2025": 12500,
+      "2026": 10120
+    },
+    "inventory": {
+      "20220001": {
+        "source_player_rows": 4280,
+        "source_games": 428,
+        "retained_games": 428,
+        "unknown_role_observations": 1610
+      },
+      "20220002": {
+        "source_player_rows": 4630,
+        "source_games": 463,
+        "retained_games": 463,
+        "unknown_role_observations": 2005
+      },
+      "20230001": {
+        "source_player_rows": 4780,
+        "source_games": 478,
+        "retained_games": 478,
+        "unknown_role_observations": 2295
+      },
+      "20230002": {
+        "source_player_rows": 4530,
+        "source_games": 453,
+        "retained_games": 428,
+        "excluded_games": 25,
+        "unknown_role_observations": 1200
+      },
+      "20240001": {
+        "source_player_rows": 4460,
+        "source_games": 446,
+        "retained_games": 446,
+        "unknown_role_observations": 320
+      },
+      "20240002": {
+        "source_player_rows": 4720,
+        "source_games": 472,
+        "retained_games": 472,
+        "unknown_role_observations": 330
+      },
+      "20240003": {
+        "source_player_rows": 2400,
+        "source_games": 240,
+        "retained_games": 240,
+        "unknown_role_observations": 240
+      },
+      "20240004": {
+        "source_player_rows": 710,
+        "source_games": 71,
+        "retained_games": 71,
+        "unknown_role_observations": 65
+      },
+      "20250001": {
+        "source_player_rows": 4930,
+        "source_games": 493,
+        "retained_games": 493,
+        "unknown_role_observations": 330
+      },
+      "20250002": {
+        "source_player_rows": 4350,
+        "source_games": 435,
+        "retained_games": 435
+      },
+      "20250003": {
+        "source_player_rows": 2180,
+        "source_games": 218,
+        "retained_games": 218,
+        "unknown_role_observations": 45
+      },
+      "20250004": {
+        "source_player_rows": 890,
+        "source_games": 89,
+        "retained_games": 89,
+        "unknown_role_observations": 35
+      },
+      "20260001": {
+        "source_player_rows": 4680,
+        "source_games": 468,
+        "retained_games": 459,
+        "excluded_games": 9,
+        "unknown_role_observations": 130
+      },
+      "20260002": {
+        "source_player_rows": 890,
+        "source_games": 89,
+        "retained_games": 89
+      },
+      "20260003": {
+        "source_player_rows": 4590,
+        "source_games": 459,
+        "retained_games": 459
+      }
+    },
+    "excludedReasons": {
+      "unknown_identity": 34
+    },
+    "identityPolicy": "same historical team_id plus normalized nickname; never merge cross-team names without verified dated links",
+    "notice": "Public competitive usage is an experience proxy, not measured private-scrim proficiency. Old 8-ban games contribute player usage only, never current BP-order labels."
+  },
+  "independentTest": false,
+  "aiCalls": 0,
+  "parameterRefit": false,
+  "seconds": 94.29436459997669,
+  "notice": "Old-development diagnostic, not proof of future 80%. Observed use and descriptive wins do not measure private-scrim proficiency. Old 8-ban rows are player observations only, not current-order labels.",
+  "gained": 74,
+  "lost": 83,
+  "autoPromoted": false
+}

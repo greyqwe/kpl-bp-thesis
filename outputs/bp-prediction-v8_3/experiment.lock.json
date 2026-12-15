@@ -1,0 +1,43 @@
+{
+  "protocol": {
+    "version": "kpl-rolling-history-v8.3",
+    "registered_on": "2026-10-27",
+    "primary_metric": "equal_BO_complete_action_Hit_at_8",
+    "top_k": 8,
+    "parent_run": "filter_E7_stage_hybrid",
+    "parent_model_fingerprint": "820332bb8fa6405a640607189a4e5b5fc5d1f9cadfd4c16422343155f69bdf12",
+    "cohort": "the existing 45 development BOs / 3128 stages only",
+    "not_read": "new event answers and the reserved 10 old check BOs",
+    "changes": [
+      "history statistics roll to the prior calendar day; no parameter refit"
+    ],
+    "arms": [
+      "frozen_window_baseline",
+      "prior_day_rolling"
+    ],
+    "fixed_parameters": {
+      "half_life_days": 14,
+      "smoothing": 30,
+      "ban_single_rank_fusion": 0.5,
+      "double": "original statistical mixture"
+    },
+    "time_policy": "Only games with date strictly before the prediction date are visible, including for opportunity denominators. Same-day games are excluded conservatively. Earlier validation results become observable history only after their day has passed; this is prequential evaluation, not a static holdout.",
+    "training_policy": "Reuse each fold's existing strictly earlier trained models and weights. Do not retrain or select hyperparameters from the present comparison.",
+    "failure_policy": "Keep every original stage in the denominator; missing/filtered target is a miss. Double pick requires both heroes as an unordered complete pair.",
+    "selection_policy": "One fixed comparison only. Report every type and every fold, paired BO bootstrap interval. Do not search more parameters or reuse the reserved old check cohort after inspecting the result.",
+    "independent_test": false,
+    "ai_called": false,
+    "notice": "This is a development evaluation of updated observable information, not new-event accuracy or proof of 80%. No DeepSeek uplift is inferred."
+  },
+  "implementation": [
+    {
+      "path": "scripts/evaluate_rolling_v8_3.py",
+      "sha256": "100d72f7c8683d11eb465aabaf6b27cf7d4d73e709fdcbf0559cee89787a0acc"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/rolling_history_v8_3.py",
+      "sha256": "376d2aa0fbaed4f58bfcbf14662bca3442306d31861402dc2b29ccc7cf42334e"
+    }
+  ],
+  "fingerprint": "3d2b795d35cf7ad29fb31bb20b11cf0e740df991647df38fa8b6752090bb2f9c"
+}

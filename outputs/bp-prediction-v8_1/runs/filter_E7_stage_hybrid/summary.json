@@ -1,0 +1,94 @@
+{
+  "configuration": {
+    "scope": "B",
+    "sampled": false,
+    "halflife": 14,
+    "smoothing": 30,
+    "kindRuns": {
+      "ban": "E6_F50",
+      "single": "E6_F50",
+      "double": "E3_S30"
+    },
+    "extension": {
+      "path": "scripts/extend_prediction_v8_1.py",
+      "sha256": "7f3d5eac10d25543de0a76aedde2a61fbd409def43e4c1192a7f27d0162d5885"
+    },
+    "ban_filter": true,
+    "baseRun": "E7_stage_hybrid"
+  },
+  "method": "diagnostic_filter",
+  "metrics": {
+    "all": {
+      "states": 3128,
+      "series": 45,
+      "failures": 3,
+      "hit1": 670,
+      "top1": 0.21061002178649232,
+      "hit3": 1374,
+      "top3": 0.4379956427015251,
+      "hit8": 2155,
+      "top8": 0.6874291938997825,
+      "microTop8": 0.6889386189258312
+    },
+    "ban": {
+      "states": 1840,
+      "series": 45,
+      "failures": 3,
+      "hit1": 428,
+      "top1": 0.22729629629629622,
+      "hit3": 853,
+      "top3": 0.4600000000000001,
+      "hit8": 1342,
+      "top8": 0.7253333333333335,
+      "microTop8": 0.7293478260869565
+    },
+    "single": {
+      "states": 736,
+      "series": 45,
+      "failures": 0,
+      "hit1": 190,
+      "top1": 0.2526851851851851,
+      "hit3": 390,
+      "top3": 0.5252777777777777,
+      "hit8": 591,
+      "top8": 0.7999999999999998,
+      "microTop8": 0.8029891304347826
+    },
+    "double": {
+      "states": 552,
+      "series": 45,
+      "failures": 0,
+      "hit1": 52,
+      "top1": 0.09888888888888889,
+      "hit3": 131,
+      "top3": 0.24827160493827166,
+      "hit8": 222,
+      "top8": 0.4109876543209877,
+      "microTop8": 0.40217391304347827
+    },
+    "pick": {
+      "states": 1288,
+      "series": 45,
+      "failures": 0,
+      "hit1": 242,
+      "top1": 0.18677248677248678,
+      "hit3": 521,
+      "top3": 0.4065608465608468,
+      "hit8": 813,
+      "top8": 0.6332804232804234,
+      "microTop8": 0.6312111801242236
+    }
+  },
+  "top8Interval": [
+    0.6705664488017431,
+    0.7051416122004361
+  ],
+  "deltaInterval": [
+    -0.000261437908496732,
+    0.002309368191721133
+  ],
+  "filteredTrueActions": 3,
+  "baseRun": "E7_stage_hybrid",
+  "fingerprint": "8e62b99fba64def7526b55858b9ff43f85c9e1b06a23892b755306dff096df9b",
+  "independentTest": false
+}

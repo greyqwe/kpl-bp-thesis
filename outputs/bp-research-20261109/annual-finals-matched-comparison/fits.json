@@ -1,0 +1,24 @@
+{
+  "ban": {
+    "trees": 314,
+    "weight": 1.0,
+    "states": 2760,
+    "coveredStates": 2760,
+    "lastTrainingDay": "2026-08-12",
+    "model": {
+      "path": "outputs/bp-research-20261109/annual-finals-matched-comparison/ban_residual.cbm",
+      "sha256": "daa66422f1673542ddd1dc7d589923329095a2534682a9e542005c97498c5f1d"
+    }
+  },
+  "double": {
+    "trees": 100,
+    "weight": 1.0,
+    "states": 828,
+    "coveredStates": 685,
+    "lastTrainingDay": "2026-08-12",
+    "model": {
+      "path": "outputs/bp-research-20261109/annual-finals-matched-comparison/double_residual.cbm",
+      "sha256": "1d50b8213500745c458fe54b0874798885037d60eb117f8021ae7ea3ded96c27"
+    }
+  }
+}

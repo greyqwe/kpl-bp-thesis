@@ -1,0 +1,26 @@
+{
+  "version": "kpl-series-baseline-v1",
+  "league_id": "20260003",
+  "scope": "2026 KPL summer, user-configured 10-ban grouped normal draft",
+  "train_before": "2026-07-31",
+  "validation_before": "2026-08-27",
+  "data_through": "2026-09-12",
+  "partition_unit": "league_id + match_id (entire BO)",
+  "evaluation_partition": "validation",
+  "test_status": "historical_regression_only_previously_exposed",
+  "fresh_confirmation_requires": "new verified series after 2026-09-12, not already used in development",
+  "seed": 20261013,
+  "games_per_series": 1,
+  "stages_zero_based": [0, 4, 5, 6, 8, 14, 15, 16],
+  "top_k": 8,
+  "search_simulations": 128,
+  "bootstrap_series_resamples": 1000,
+  "methods": ["popularity_joint", "evidence", "puct"],
+  "notes": [
+    "No weight tuning in this baseline run. All three methods return up to eight legal ACTION GROUPS, not eight heroes versus eight pairs.",
+    "Training statistics and default rosters are frozen at train cutoff. Evaluation uses only prior games and current-stage prefix.",
+    "Series with unverified score, missing game or malformed normal BP are quarantined as a whole. Known game7/no-BP records are identified, not simulated as normal drafts.",
+    "Ban of an opponent-used hero is a user-interface restriction, not assumed to be an official rule: such observed bans are counted separately, not called cheating or silently repaired.",
+    "All presently available data has been inspected in earlier development. Chronological separation is not proof of a never-seen final holdout."
+  ]
+}

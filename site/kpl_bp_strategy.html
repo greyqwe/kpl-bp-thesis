@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KPL 全局 BP · 对局工作台</title>
+  <link rel="stylesheet" href="bp_workspace.css"><link rel="stylesheet" href="bp_workspace_v6.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <div><small id="blueBanTitle">蓝方禁用</small><div id="blueBans" class="bans"></div></div>
+    <div class="status"><div class="eyebrow">KPL · SERIES DRAFT</div><h1 id="seriesLabel">全局 BP 工作台</h1><div id="stageLabel">正在连接本地推荐引擎…</div></div>
+    <div><small id="redBanTitle">红方禁用</small><div id="redBans" class="bans right"></div></div>
+  </header>
+  <nav class="workspace-nav" aria-label="工作台工具">
+    <span class="workspace-mark">对局工作台 <small>目录 V6 · 排序 V5</small></span>
+    <div><button id="configure">对局设置</button><button id="openAI">AI助手</button><button id="openCatalog">英雄目录</button><button id="openDetails">分析与评测</button><button id="openReview">回放与导出</button></div>
+  </nav>
+  <section class="main">
+    <section class="draft-board" aria-label="当前对局">
+      <aside id="bluePlayers" class="players" aria-label="蓝方选手"></aside>
+      <section class="center">
+        <nav id="tabs" aria-label="分路筛选"></nav>
+        <div id="heroPool" class="hero-pool" tabindex="0" aria-label="英雄池，四行可见，内部滚动"></div>
+        <div class="pool-footer"><span id="poolCount"></span><span>灰色不可用 · 悬停查看原因</span></div>
+        <section class="draft-flow" aria-label="BP进度"><div id="phaseRail"></div><p id="nextStage"></p><p id="ruleStamp"></p></section>
+      </section>
+      <aside id="redPlayers" class="players red" aria-label="红方选手"></aside>
+    </section>
+    <aside class="advice" aria-label="本阶段建议">
+      <div class="advice-head"><div><span class="eyebrow">NEXT ACTION · BP LAB</span><h2 id="adviceTitle">本阶段建议</h2></div><button id="quickRefresh" title="重新生成当前建议">刷新</button></div>
+      <p id="adviceSummary" class="advice-summary">正在读取当前状态…</p>
+      <p id="banRoleNote" class="data-note" role="status" hidden></p>
+      <div id="recommendations" class="rec-grid" aria-live="polite"></div>
+      <button id="showMore" class="more-button" hidden>展开更多方案</button>
+      <p class="advice-footnote">历史选择倾向，不是胜率。详细依据和版本限制见“分析与评测”。</p>
+    </aside>
+  </section>
+  <footer><div id="hint" role="status">请选择英雄</div><button id="undo">撤回本阶段</button><button id="confirm" class="primary" disabled>确认</button><div id="finish" hidden><select id="winner" aria-label="实际胜方"></select><label><input id="swap" type="checkbox">下一局交换红蓝方</label><button id="next" class="primary">登记胜方并进入下一局</button></div></footer>
+</main>
+<dialog id="setup"><form id="setupForm">
+  <div class="eyebrow">MATCH SETUP</div><h2>系列赛与上场名单</h2><p>默认名单来自最后出场记录，不保证是当前首发，请按实际比赛修改。</p>
+  <div class="setup-options"><label>赛制 <select id="bo"><option value="3">BO3</option><option value="5" selected>BO5</option><option value="7">BO7</option></select></label><label>元流职业约束 <select id="yuanliuPolicy"><option value="same_team_one">同队每局最多一位（本地规则）</option><option value="legacy">沿用旧版职业ID规则</option></select></label></div>
+  <p class="data-note">职业独立禁用、跨局按职业ID限制；同队限一位是明确的本地约束，不声称已核验完整KPL特殊规则。系列赛开始后不更换规则，旧存档沿用原规则。</p>
+  <label>BP规则档案 <select id="bpRuleProfile"><option value="local">工作台自定义：对方系列已用英雄不可再Ban</option><option value="observed_10ban">历史20动作实验：允许Ban对方系列已用英雄</option></select></label><p class="data-note">历史实验档案仅核对20动作/17提交顺序，不能替代完整赛事规则公告。此设置与元流职业约束分开；系列赛开始后锁定。</p>
+  <div class="setup-teams"><section><h3>蓝方</h3><select id="blueTeam" aria-label="蓝方战队"></select><div id="blueRoster"></div></section><section><h3>红方</h3><select id="redTeam" aria-label="红方战队"></select><div id="redRoster"></div></section></div>
+  <p class="notice">常规局：每方5 Ban，双选一次确认。未自动接入巅峰盲选。目录新增王维，当前赛事资格及新版本强度尚未核验。</p>
+  <div class="dialog-actions"><button type="button" id="cancelSetup">取消</button><button class="primary">保存设置</button><button type="button" id="reset">清空系列赛记录</button></div>
+</form></dialog>
+<dialog id="analysis">
+  <div class="analysis-head"><div><div class="eyebrow">ANALYSIS LAB</div><h2>完整依据与评测</h2></div><button id="closeDetails">关闭</button></div>
+  <div class="analysis-controls"><label>用途 <select id="ranking"><option value="prediction">预测真实选择</option><option value="evidence">阵容决策建议</option><option value="search">回应推演（实验）</option></select></label><label>模型 <select id="predictor"><option value="learned">V5 分阶段预测</option><option value="v8">V8.1 新版开发候选</option><option value="v7">V7 联合排序（实验）</option><option value="v4">学习型 V4 对照</option><option value="baseline">旧版基线</option></select></label><label>方案数量 <select id="recCount"><option>8</option></select></label><button id="refresh">重新分析</button><button id="showForecast">条件流程推演</button><button id="openPredictionReport">真实比赛历史对照</button><button id="openV7Report">V7开发对照</button><button id="openV8Report">本轮升级实验</button></div>
+  <div id="dataNote" class="data-note"></div><div id="analysisSummary"></div><div id="analysisBody"></div>
+</dialog>
+<dialog id="catalogDialog"><div class="analysis-head"><h2>英雄目录与BP身份</h2><button id="closeCatalog">关闭</button></div><div id="catalogBody"></div></dialog>
+<dialog id="aiDialog" aria-labelledby="aiTitle">
+  <div class="analysis-head"><div><h2 id="aiTitle">DeepSeek AI助手</h2><p class="data-note">整理当前Top8的已有依据。当前版本不调整排名。</p></div><button id="closeAI">关闭</button></div>
+  <form id="aiSettingsForm" autocomplete="off">
+    <div class="ai-settings"><label>模型<select id="aiModel"><option value="deepseek-flash">DeepSeek Flash</option><option value="deepseek-v4-pro">DeepSeek Pro</option></select></label><label>API密钥<input id="aiKey" type="password" autocomplete="new-password" spellcheck="false" placeholder="填写新密钥；已保存时可留空"></label><button id="saveAI" type="submit">保存本机设置</button></div>
+    <p class="data-note">密钥用当前Windows账户加密保存，不加入比赛记录或导出文件。保存设置不会调用API。</p>
+  </form>
+  <p id="aiStatus" role="status">读取设置后显示连接状态。</p>
+  <div class="dialog-actions"><button id="probeAI">测试连接（调用API）</button><button id="explainAI" class="primary">生成当前Top8的AI依据</button></div>
+  <p class="notice">按本轮选择，付费AI调用已关闭，本地预测不受影响。以后明确允许并核验预算保护后，才进行真实连接或效果实验。只发送候选及模型已有公开统计依据；密钥不进入浏览器BP存档和导出文件。</p>
+  <div id="aiBody" class="ai-results" aria-live="polite"><p>尚未生成AI依据。</p></div>
+</dialog>
+<dialog id="reviewDialog"><div class="analysis-head"><h2>本系列回放与导出</h2><button id="closeReview">关闭</button></div><p class="notice">本页操作不是独立 KPL 比赛验证。采用建议或已看过建议后的选择不能证明预测有效。</p><div id="reviewBody"></div><div class="dialog-actions"><button id="exportReviewJson">导出 JSON 记录</button><button id="exportReviewMd">导出 Markdown 报告</button></div></dialog>
+<dialog id="forecastDialog"><div class="analysis-head"><h2>条件 BP 流程推演</h2><button id="closeForecast">关闭</button></div><p class="notice">后续步骤假设此前预测成立，误差会累积。不会替你提交 BP。</p><div id="forecastBody"></div></dialog>
+<dialog id="predictionReport"><div class="analysis-head"><h2>下一阶段预测 · 历史比赛对照</h2><button id="closePredictionReport">关闭</button></div><div id="predictionReportBody"></div><button id="exportPredictionReport">导出评测 JSON</button></dialog>
+<script src="hero_assets.js"></script><script src="hero_assets_extra.js"></script><script src="bp_review.js"></script><script src="bp_workspace.js"></script><script src="bp_ai.js"></script><script src="bp_v81.js"></script>
+</body></html>

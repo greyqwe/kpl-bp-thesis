@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-02",
+  "targetSeason": "S45",
+  "phaseSnapshots": [
+    {
+      "id": "camp-phase-public-20261028",
+      "title": "王者营地强势时段榜公开预览",
+      "snapshotDate": "2026-10-28",
+      "knownAt": "2026-11-02",
+      "tier": null,
+      "sampleGames": null,
+      "metricDefinition": null,
+      "algorithmTesting": true,
+      "complete": false,
+      "source": {"url": "https://camp.qq.com/h5/webdist/hero-hot-list/index.html?ranktype=1", "title": "王者营地官方H5：强势时段榜", "publishedAt": null, "retrievedAt": "2026-11-02"},
+      "archivePath": "outputs/bp-season-v8_8/camp-phase-20261028-visible.txt",
+      "notice": "公开分享页只展示10名英雄，并提示完整榜单需在王者营地查看。三列为前期、中期、后期原始指标；未展示计算定义、分段或样本量，不按胜率或出场率解释，也不补零代表未展示的英雄。",
+      "rows": [
+        {"hero": "蒙恬", "sourceProfession": "坦克", "early": 0.6359, "mid": 0.461, "late": 0.4717},
+        {"hero": "阿古朵", "sourceProfession": "射手", "early": 0.6216, "mid": 0.4908, "late": 0.4761},
+        {"hero": "雅典娜", "sourceProfession": "战士/刺客", "early": 0.6137, "mid": 0.6061, "late": 0.511},
+        {"hero": "芈月", "sourceProfession": "法师/战士", "early": 0.5944, "mid": 0.5151, "late": 0.4568},
+        {"hero": "裴擒虎", "sourceProfession": "刺客", "early": 0.5808, "mid": 0.5016, "late": 0.4875},
+        {"hero": "沈梦溪", "sourceProfession": "法师", "early": 0.5743, "mid": 0.5156, "late": 0.4934},
+        {"hero": "鬼谷子", "sourceProfession": "辅助/法师", "early": 0.5696, "mid": 0.544, "late": 0.5365},
+        {"hero": "西施", "sourceProfession": "法师", "early": 0.5696, "mid": 0.5269, "late": 0.4981},
+        {"hero": "盾山", "sourceProfession": "辅助/坦克", "early": 0.5652, "mid": 0.5364, "late": 0.5166},
+        {"hero": "元歌", "sourceProfession": "刺客", "early": 0.5641, "mid": 0.5169, "late": 0.5685}
+      ]
+    }
+  ],
+  "contextFacts": [
+    {
+      "id": "s45-wuxing-qianshan-release",
+      "season": "S45",
+      "subject": "召唤师技能：雾行千山",
+      "kind": "summoner_skill",
+      "heroes": [],
+      "scope": "live",
+      "verified": true,
+      "reviewer": "Codex核对开发者版本说明",
+      "knownAt": "2026-11-02",
+      "effectiveAt": "2026-09-23",
+      "summary": "开发者S45版本说明确认：定向穿墙位移，途中具备闪避效果并减速沿途目标；位移时仍可普攻、施法。",
+      "limitations": "仅确认发布时机制，不证明所有射手加强。当前冷却数值、具体英雄交互、后续热更新及KPL采用范围仍需核验。",
+      "source": {"url": "https://apps.apple.com/cn/app/id989673964", "title": "腾讯《王者荣耀》App Store开发者版本说明12.1.1.1", "publishedAt": "2026-09-22", "retrievedAt": "2026-11-02"}
+    },
+    {
+      "id": "s45-niumo-release",
+      "season": "S45",
+      "subject": "牛魔：玩法升级",
+      "kind": "hero_rework",
+      "heroes": ["牛魔"],
+      "scope": "live",
+      "verified": true,
+      "reviewer": "Codex核对开发者版本说明",
+      "knownAt": "2026-11-02",
+      "effectiveAt": "2026-09-23",
+      "summary": "开发者S45版本说明确认牛魔加入掷斧与拾取、召回联动，并调整二、三技能撞击伤害机制。",
+      "limitations": "玩法变更不能直接换算成胜率提升；具体数值和KPL比赛服采用情况尚未核实。",
+      "source": {"url": "https://apps.apple.com/cn/app/id989673964", "title": "腾讯《王者荣耀》App Store开发者版本说明12.1.1.1", "publishedAt": "2026-09-22", "retrievedAt": "2026-11-02"}
+    }
+  ],
+  "patches": [],
+  "records": [],
+  "pending": [
+    {"id": "skill-impact", "claim": "S45雾行千山对英雄强度的净影响", "needs": "分别比较射手自身机动性收益、敌方突进威胁及替换原召唤师技能的代价；确认英雄交互和比赛服适用性", "status": "unverified"},
+    {"id": "skill-cooldown", "claim": "雾行千山冷却数值与后续调整", "needs": "抢先服与正式服转载存在90秒、100秒差别；需核对当前正式服原始公告或游戏说明，不混用测试数值", "status": "conflicting_versions", "sources": [{"title": "9月15日抢先服转载，仅作线索", "url": "https://bbs.hupu.com/642430320.html"}, {"title": "9月23日正式服转载，待原文核实", "url": "https://app.ali213.net/news/226347.html"}]},
+    {"id": "peak-stats", "claim": "S45王者营地顶端巅峰赛出场率、胜率", "needs": "用户分享链接已核实为强势时段榜，未显示胜率、出场率或分段。仍需英雄热度榜中带日期、分段名称的对应页面或截图", "status": "different_board_received"},
+    {"id": "equipment-live", "claim": "S45装备调整及具体受益英雄", "needs": "已找到制裁之刃、暴烈之甲、不死鸟之眼、冰霜冲击、怒龙剑盾、破魔刀的更新转载；核对官方原文及后续补丁，再按出装与攻击机制建立受益关系", "status": "primary_source_pending", "sources": [{"title": "S45正式服更新转载，仅作核验线索", "url": "https://app.ali213.net/news/226347.html"}]},
+    {"id": "miledi-zhenji", "claim": "米莱狄克制甄姬", "needs": "已找到旧版本攻略线索；须在S45验证机械仆从与弹射、清线机制，不能直接认定整局优势", "status": "current_patch_unverified", "sources": [{"title": "2026年4月攻略，非S45证据", "url": "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3727033935757313"}]},
+    {"id": "jiangziya-miledi", "claim": "姜子牙克制米莱狄", "needs": "已找到旧版本召唤物经验收益线索；须在S45核实，区分4级前清线压力与升级收益，不标为无条件克制", "status": "current_patch_unverified", "sources": [{"title": "2022年重做攻略，仅作历史线索", "url": "https://game.xiaomi.com/viewpoint/1401818127_1669132362952_13"}]}
+  ],
+  "notice": "研究目标S45；已核实2条开发者发布说明，并接入营地10月28日强势时段榜的10条公开预览。该榜指标不是已核实的胜率/出场率，分段未显示；Top8排序尚未调整。"
+}

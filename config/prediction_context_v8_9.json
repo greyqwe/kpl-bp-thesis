@@ -1,0 +1,16 @@
+{
+  "version": "s45-context-rerank-v8.9",
+  "profile": "S45-20261102",
+  "candidateHead": 64,
+  "externalWeight": 0.15,
+  "relationWeights": {"机制": 1.0, "条件": 0.45, "团战": 0.4, "推演": 0.0},
+  "kindWeights": {
+    "ban": {"market": 0.65, "counter": 0.25, "tempo": 0.10},
+    "pick": {"market": 0.35, "counter": 0.40, "tempo": 0.25}
+  },
+  "phaseWeights": [0.35, 0.35, 0.30],
+  "knownAt": "2026-11-02",
+  "historicalPolicy": "strict_prior_day",
+  "livePolicy": "explicit_live_on_server_today_only",
+  "notice": "固定、未经拟合的启发式重排配方；默认不使用推演关系。三率中的胜率含低分段样本，仅作弱参考。未证明命中率提升。"
+}

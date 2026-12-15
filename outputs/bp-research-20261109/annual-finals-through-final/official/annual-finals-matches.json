@@ -1,0 +1,4539 @@
+{
+  "message": "",
+  "code": 200,
+  "request_id": "1339610355c66f71a8eeb0f597e662d9",
+  "results": [
+    {
+      "match_id": "2026100201",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-02 14:00:00",
+      "end_time": "2026-10-02 15:30:44",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_36_1790920656",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3329eaf2hz",
+              "video_url": "https://v.qq.com/x/page/i3329eaf2hz.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_37_1790922838",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "h3330289abj",
+              "video_url": "https://v.qq.com/x/page/h3330289abj.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_38_1790925117",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "p3330w4gmb6",
+              "video_url": "https://v.qq.com/x/page/p3330w4gmb6.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100202",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-02 17:00:00",
+      "end_time": "2026-10-02 18:29:46",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W1D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_39_1790931796",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d333082cwa2",
+              "video_url": "https://v.qq.com/x/page/d333082cwa2.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_40_1790933670",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3330bst2nr",
+              "video_url": "https://v.qq.com/x/page/l3330bst2nr.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_41_1790935560",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3330uhhdcq",
+              "video_url": "https://v.qq.com/x/page/g3330uhhdcq.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100203",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-02 20:00:00",
+      "end_time": "2026-10-02 22:04:27",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W1D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_42_1790942307",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y3330sb3clo",
+              "video_url": "https://v.qq.com/x/page/y3330sb3clo.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_43_1790944220",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c33302f4vaq",
+              "video_url": "https://v.qq.com/x/page/c33302f4vaq.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_44_1790946450",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3330zxpe95",
+              "video_url": "https://v.qq.com/x/page/g3330zxpe95.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_45_1790948365",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o3330e8g8t1",
+              "video_url": "https://v.qq.com/x/page/o3330e8g8t1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100301",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-03 14:00:00",
+      "end_time": "2026-10-03 16:14:46",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_54_1791007059",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3331ikbuyo",
+              "video_url": "https://v.qq.com/x/page/i3331ikbuyo.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_55_1791009223",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3331g6rbpg",
+              "video_url": "https://v.qq.com/x/page/l3331g6rbpg.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_56_1791011726",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3331vdrcmc",
+              "video_url": "https://v.qq.com/x/page/n3331vdrcmc.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_57_1791013545",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l33312tklld",
+              "video_url": "https://v.qq.com/x/page/l33312tklld.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100302",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-03 17:00:00",
+      "end_time": "2026-10-03 20:14:18",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W2D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_58_1791019858",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3331r54q1y",
+              "video_url": "https://v.qq.com/x/page/e3331r54q1y.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_59_1791022077",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3331adm42c",
+              "video_url": "https://v.qq.com/x/page/x3331adm42c.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_60_1791024076",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3331ta6xw1",
+              "video_url": "https://v.qq.com/x/page/n3331ta6xw1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_61_1791026251",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c3331fenspc",
+              "video_url": "https://v.qq.com/x/page/c3331fenspc.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_62_1791028095",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3331pe23g6",
+              "video_url": "https://v.qq.com/x/page/v3331pe23g6.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100303",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-03 20:00:00",
+      "end_time": "2026-10-04 00:17:32",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W2D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_63_1791033789",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3331uieb3p",
+              "video_url": "https://v.qq.com/x/page/n3331uieb3p.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_64_1791036072",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t3331ehr5qi",
+              "video_url": "https://v.qq.com/x/page/t3331ehr5qi.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_65_1791038220",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3331k04i00",
+              "video_url": "https://v.qq.com/x/page/i3331k04i00.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_66_1791040873",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d33311kz3ci",
+              "video_url": "https://v.qq.com/x/page/d33311kz3ci.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_67_1791042705",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3331f45kdk",
+              "video_url": "https://v.qq.com/x/page/r3331f45kdk.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100401",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-04 14:00:00",
+      "end_time": "2026-10-04 15:40:38",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_69_1791093466",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t3332i95823",
+              "video_url": "https://v.qq.com/x/page/t3332i95823.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_70_1791095941",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3332wbvdmw",
+              "video_url": "https://v.qq.com/x/page/q3332wbvdmw.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_71_1791098092",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3332xervuu",
+              "video_url": "https://v.qq.com/x/page/s3332xervuu.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100402",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-04 17:00:00",
+      "end_time": "2026-10-04 19:24:55",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W3D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_72_1791104208",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3332kys1vi",
+              "video_url": "https://v.qq.com/x/page/n3332kys1vi.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_73_1791106027",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b3332kvfrgy",
+              "video_url": "https://v.qq.com/x/page/b3332kvfrgy.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_74_1791108081",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r33324cxf2t",
+              "video_url": "https://v.qq.com/x/page/r33324cxf2t.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_75_1791110044",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3332mgauym",
+              "video_url": "https://v.qq.com/x/page/s3332mgauym.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_76_1791111735",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3332txpo16",
+              "video_url": "https://v.qq.com/x/page/i3332txpo16.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100403",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-04 20:00:00",
+      "end_time": "2026-10-04 22:11:52",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W3D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_77_1791117402",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3332mrws0s",
+              "video_url": "https://v.qq.com/x/page/d3332mrws0s.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_78_1791119553",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f3332wlnxnc",
+              "video_url": "https://v.qq.com/x/page/f3332wlnxnc.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_79_1791121886",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o3333spyt0d",
+              "video_url": "https://v.qq.com/x/page/o3333spyt0d.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100501",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-05 14:00:00",
+      "end_time": "2026-10-05 16:43:44",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W4D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_81_1791179900",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x33330wcton",
+              "video_url": "https://v.qq.com/x/page/x33330wcton.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_82_1791182825",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3333a1nhu0",
+              "video_url": "https://v.qq.com/x/page/r3333a1nhu0.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_83_1791184784",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f33339z2jzn",
+              "video_url": "https://v.qq.com/x/page/f33339z2jzn.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_84_1791186667",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l33344fpx0c",
+              "video_url": "https://v.qq.com/x/page/l33344fpx0c.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_85_1791188340",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3334fikrox",
+              "video_url": "https://v.qq.com/x/page/z3334fikrox.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100502",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-05 17:00:00",
+      "end_time": "2026-10-05 19:33:49",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W4D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_86_1791193865",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3334vtesf3",
+              "video_url": "https://v.qq.com/x/page/s3334vtesf3.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_87_1791196258",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3334412di1",
+              "video_url": "https://v.qq.com/x/page/d3334412di1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_88_1791198627",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i33349r7lcs",
+              "video_url": "https://v.qq.com/x/page/i33349r7lcs.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100503",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-05 20:00:00",
+      "end_time": "2026-10-05 22:51:00",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W4D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_89_1791204240",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m33349jk6ov",
+              "video_url": "https://v.qq.com/x/page/m33349jk6ov.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_90_1791206344",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3334m0ubb4",
+              "video_url": "https://v.qq.com/x/page/l3334m0ubb4.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_91_1791208910",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3334fl441m",
+              "video_url": "https://v.qq.com/x/page/x3334fl441m.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_92_1791210681",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3334pshdqz",
+              "video_url": "https://v.qq.com/x/page/k3334pshdqz.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100601",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-06 14:00:00",
+      "end_time": "2026-10-06 15:34:39",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W5D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_95_1791266434",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3335c10g92",
+              "video_url": "https://v.qq.com/x/page/q3335c10g92.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_96_1791268566",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t333561fg7s",
+              "video_url": "https://v.qq.com/x/page/t333561fg7s.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_97_1791270705",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3335jd35h6",
+              "video_url": "https://v.qq.com/x/page/x3335jd35h6.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100602",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-06 17:00:00",
+      "end_time": "2026-10-06 18:19:10",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W5D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_98_1791277038",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3335li3629",
+              "video_url": "https://v.qq.com/x/page/v3335li3629.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_99_1791279051",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3335p43b32",
+              "video_url": "https://v.qq.com/x/page/z3335p43b32.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_100_1791280810",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3335wl60ls",
+              "video_url": "https://v.qq.com/x/page/e3335wl60ls.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100603",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-06 20:00:00",
+      "end_time": "2026-10-06 22:09:27",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W5D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_101_1791287829",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a3335x4fp1q",
+              "video_url": "https://v.qq.com/x/page/a3335x4fp1q.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_102_1791290223",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "p3335s696k2",
+              "video_url": "https://v.qq.com/x/page/p3335s696k2.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_103_1791292185",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f3335fivpf9",
+              "video_url": "https://v.qq.com/x/page/f3335fivpf9.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_104_1791294242",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3335ymr1m5",
+              "video_url": "https://v.qq.com/x/page/x3335ymr1m5.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100701",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-07 14:00:00",
+      "end_time": "2026-10-07 15:46:45",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W6D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_106_1791352881",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l33369usw8t",
+              "video_url": "https://v.qq.com/x/page/l33369usw8t.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_107_1791355376",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f33362e5gbt",
+              "video_url": "https://v.qq.com/x/page/f33362e5gbt.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_108_1791357745",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c33364w4vwi",
+              "video_url": "https://v.qq.com/x/page/c33364w4vwi.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100702",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-07 17:00:00",
+      "end_time": "2026-10-07 19:07:40",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W6D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_109_1791363552",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a3336smylnj",
+              "video_url": "https://v.qq.com/x/page/a3336smylnj.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_110_1791365481",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i33367f96lh",
+              "video_url": "https://v.qq.com/x/page/i33367f96lh.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_111_1791367391",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3337ie4nyl",
+              "video_url": "https://v.qq.com/x/page/d3337ie4nyl.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_112_1791369858",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3337iwo5vu",
+              "video_url": "https://v.qq.com/x/page/w3337iwo5vu.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100703",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-07 20:00:00",
+      "end_time": "2026-10-07 22:57:47",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M1W6D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_113_1791375373",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m33371c2vcv",
+              "video_url": "https://v.qq.com/x/page/m33371c2vcv.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_114_1791377475",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3337o3s66h",
+              "video_url": "https://v.qq.com/x/page/n3337o3s66h.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_115_1791379926",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3337m6lvhy",
+              "video_url": "https://v.qq.com/x/page/k3337m6lvhy.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_116_1791381892",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3337p93h9t",
+              "video_url": "https://v.qq.com/x/page/v3337p93h9t.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_117_1791383435",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c333748jxb5",
+              "video_url": "https://v.qq.com/x/page/c333748jxb5.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100901",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-09 17:00:00",
+      "end_time": "2026-10-09 19:44:20",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_119_1791536354",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o33409fzgst",
+              "video_url": "https://v.qq.com/x/page/o33409fzgst.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_120_1791538287",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m334076trbp",
+              "video_url": "https://v.qq.com/x/page/m334076trbp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_121_1791540339",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "p3340dfmwv9",
+              "video_url": "https://v.qq.com/x/page/p3340dfmwv9.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_122_1791542111",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33402a9eyu",
+              "video_url": "https://v.qq.com/x/page/g33402a9eyu.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_123_1791544432",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3340gocke5",
+              "video_url": "https://v.qq.com/x/page/d3340gocke5.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026100902",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-09 20:00:00",
+      "end_time": "2026-10-09 22:14:07",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W1D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_124_1791550454",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3340pvjgvx",
+              "video_url": "https://v.qq.com/x/page/n3340pvjgvx.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_125_1791552200",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "j3340meh21g",
+              "video_url": "https://v.qq.com/x/page/j3340meh21g.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_126_1791553997",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3340wdybnr",
+              "video_url": "https://v.qq.com/x/page/z3340wdybnr.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101001",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-10 17:00:00",
+      "end_time": "2026-10-10 19:47:58",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_129_1791622698",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "u3342kjq7mq",
+              "video_url": "https://v.qq.com/x/page/u3342kjq7mq.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_130_1791624944",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a33425nu3ox",
+              "video_url": "https://v.qq.com/x/page/a33425nu3ox.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_131_1791627405",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "h3342czl2uo",
+              "video_url": "https://v.qq.com/x/page/h3342czl2uo.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_132_1791629291",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3342qxbltr",
+              "video_url": "https://v.qq.com/x/page/r3342qxbltr.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_133_1791631356",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3342i7hbqn",
+              "video_url": "https://v.qq.com/x/page/w3342i7hbqn.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101002",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-10 20:00:00",
+      "end_time": "2026-10-10 23:33:22",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W2D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_134_1791637164",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c3342d8bhkz",
+              "video_url": "https://v.qq.com/x/page/c3342d8bhkz.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_135_1791638989",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3342zjt450",
+              "video_url": "https://v.qq.com/x/page/k3342zjt450.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_136_1791640785",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o3342yce7fg",
+              "video_url": "https://v.qq.com/x/page/o3342yce7fg.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_137_1791642818",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3342j7lmuv",
+              "video_url": "https://v.qq.com/x/page/s3342j7lmuv.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_138_1791644886",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3342kvb18i",
+              "video_url": "https://v.qq.com/x/page/i3342kvb18i.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101101",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-11 17:00:00",
+      "end_time": "2026-10-11 19:31:44",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_140_1791709212",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i334325x5ji",
+              "video_url": "https://v.qq.com/x/page/i334325x5ji.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_141_1791711063",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3343nb4due",
+              "video_url": "https://v.qq.com/x/page/e3343nb4due.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_142_1791713552",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "p3343aqkhur",
+              "video_url": "https://v.qq.com/x/page/p3343aqkhur.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_143_1791715355",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3343bf9zyq",
+              "video_url": "https://v.qq.com/x/page/n3343bf9zyq.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_144_1791716969",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z33439pfnu4",
+              "video_url": "https://v.qq.com/x/page/z33439pfnu4.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101102",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-11 20:00:00",
+      "end_time": "2026-10-11 23:13:43",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M2W3D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_145_1791722547",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t3343v7awzh",
+              "video_url": "https://v.qq.com/x/page/t3343v7awzh.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_146_1791724513",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i334332f4za",
+              "video_url": "https://v.qq.com/x/page/i334332f4za.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_147_1791726592",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m334318kd4x",
+              "video_url": "https://v.qq.com/x/page/m334318kd4x.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_148_1791728915",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3343xed4cp",
+              "video_url": "https://v.qq.com/x/page/e3343xed4cp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_149_1791730538",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s33439ncxng",
+              "video_url": "https://v.qq.com/x/page/s33439ncxng.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101201",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-12 17:00:00",
+      "end_time": "2026-10-12 18:25:20",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_152_1791795556",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33454oykzl",
+              "video_url": "https://v.qq.com/x/page/g33454oykzl.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_153_1791797509",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3345vv56ou",
+              "video_url": "https://v.qq.com/x/page/q3345vv56ou.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_154_1791799505",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b33451jijgp",
+              "video_url": "https://v.qq.com/x/page/b33451jijgp.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101202",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-12 20:00:00",
+      "end_time": "2026-10-12 22:17:20",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W1D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_155_1791806206",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3345d7uxqa",
+              "video_url": "https://v.qq.com/x/page/x3345d7uxqa.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_156_1791807936",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3345wkkm0y",
+              "video_url": "https://v.qq.com/x/page/q3345wkkm0y.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_157_1791809952",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m3345g8mg60",
+              "video_url": "https://v.qq.com/x/page/m3345g8mg60.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_158_1791811772",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3345rmnb95",
+              "video_url": "https://v.qq.com/x/page/v3345rmnb95.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_159_1791813409",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3345nu6vir",
+              "video_url": "https://v.qq.com/x/page/e3345nu6vir.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101401",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-14 17:00:00",
+      "end_time": "2026-10-14 18:31:38",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_5_1791968343",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i334895k39k",
+              "video_url": "https://v.qq.com/x/page/i334895k39k.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_6_1791970593",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y33485ylqa3",
+              "video_url": "https://v.qq.com/x/page/y33485ylqa3.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_7_1791972403",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x33484477b7",
+              "video_url": "https://v.qq.com/x/page/x33484477b7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101402",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-14 20:00:00",
+      "end_time": "2026-10-14 21:54:21",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W2D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_8_1791979042",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "p3349hm6sx2",
+              "video_url": "https://v.qq.com/x/page/p3349hm6sx2.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_9_1791980761",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3349vois88",
+              "video_url": "https://v.qq.com/x/page/q3349vois88.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_10_1791982621",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3349i7njrd",
+              "video_url": "https://v.qq.com/x/page/k3349i7njrd.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_11_1791984693",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3349ocjv0n",
+              "video_url": "https://v.qq.com/x/page/l3349ocjv0n.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101501",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-15 17:00:00",
+      "end_time": "2026-10-15 19:32:25",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_13_1792054719",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3350lhnjv5",
+              "video_url": "https://v.qq.com/x/page/d3350lhnjv5.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_14_1792056705",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m3350z3iw32",
+              "video_url": "https://v.qq.com/x/page/m3350z3iw32.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_15_1792058641",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3350a0t9wr",
+              "video_url": "https://v.qq.com/x/page/v3350a0t9wr.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_16_1792060594",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3350z21a2s",
+              "video_url": "https://v.qq.com/x/page/l3350z21a2s.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_17_1792062405",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r33505wmpb2",
+              "video_url": "https://v.qq.com/x/page/r33505wmpb2.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101502",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-15 20:00:00",
+      "end_time": "2026-10-15 23:51:05",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W3D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_18_1792068122",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s33519xq7ou",
+              "video_url": "https://v.qq.com/x/page/s33519xq7ou.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_19_1792070661",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3351w7qze6",
+              "video_url": "https://v.qq.com/x/page/g3351w7qze6.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_20_1792073501",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3351bb3bdd",
+              "video_url": "https://v.qq.com/x/page/g3351bb3bdd.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_21_1792076295",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a33519qzysp",
+              "video_url": "https://v.qq.com/x/page/a33519qzysp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_22_1792078095",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o335101m2xi",
+              "video_url": "https://v.qq.com/x/page/o335101m2xi.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101601",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-16 17:00:00",
+      "end_time": "2026-10-16 18:31:38",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W4D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_25_1792141117",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t33526jehq6",
+              "video_url": "https://v.qq.com/x/page/t33526jehq6.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_26_1792143280",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y3352q0tceo",
+              "video_url": "https://v.qq.com/x/page/y3352q0tceo.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_27_1792145373",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r33528ijivv",
+              "video_url": "https://v.qq.com/x/page/r33528ijivv.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101602",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-16 20:00:00",
+      "end_time": "2026-10-16 22:04:42",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W4D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_28_1792151836",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3352kdact2",
+              "video_url": "https://v.qq.com/x/page/v3352kdact2.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_29_1792153825",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3352kisjfv",
+              "video_url": "https://v.qq.com/x/page/w3352kisjfv.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_30_1792156499",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3352m8zsb1",
+              "video_url": "https://v.qq.com/x/page/i3352m8zsb1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_31_1792158287",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "j3352jkojs5",
+              "video_url": "https://v.qq.com/x/page/j3352jkojs5.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101701",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-17 17:00:00",
+      "end_time": "2026-10-17 18:26:45",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W5D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_33_1792227477",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3354xukb3k",
+              "video_url": "https://v.qq.com/x/page/q3354xukb3k.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_34_1792229739",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3354ttlvl0",
+              "video_url": "https://v.qq.com/x/page/v3354ttlvl0.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_35_1792231707",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b3354v024fz",
+              "video_url": "https://v.qq.com/x/page/b3354v024fz.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101702",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10018",
+        "team_name": "济南RW侠",
+        "team_icon": "https://smobatv-pic.tga.qq.com/11ba263f0d5d6fd422c4efb14df3ad62.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "RW侠"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-17 20:00:00",
+      "end_time": "2026-10-17 21:27:21",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W5D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_36_1792238241",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33545345x9",
+              "video_url": "https://v.qq.com/x/page/g33545345x9.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_37_1792240430",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z33541hvqxt",
+              "video_url": "https://v.qq.com/x/page/z33541hvqxt.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_38_1792242418",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y3354izxtb6",
+              "video_url": "https://v.qq.com/x/page/y3354izxtb6.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101801",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 5,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-18 17:00:00",
+      "end_time": "2026-10-18 19:03:26",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W6D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_40_1792313942",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3356y3d3oo",
+              "video_url": "https://v.qq.com/x/page/q3356y3d3oo.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_41_1792316152",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m3356mamcep",
+              "video_url": "https://v.qq.com/x/page/m3356mamcep.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_42_1792318138",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t3356ssgcku",
+              "video_url": "https://v.qq.com/x/page/t3356ssgcku.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_43_1792320206",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3356ci9xjk",
+              "video_url": "https://v.qq.com/x/page/k3356ci9xjk.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101802",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 5,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-18 20:00:00",
+      "end_time": "2026-10-18 22:15:34",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "lts",
+      "match_stage_desc": "擂台赛",
+      "cc_match_id": "KPL2026S3M3W6D2",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_44_1792325736",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33561v53c9",
+              "video_url": "https://v.qq.com/x/page/g33561v53c9.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_45_1792327744",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b3356wpvsza",
+              "video_url": "https://v.qq.com/x/page/b3356wpvsza.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_46_1792329574",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "u3356bgtiyl",
+              "video_url": "https://v.qq.com/x/page/u3356bgtiyl.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_47_1792331714",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a3356lrw9hb",
+              "video_url": "https://v.qq.com/x/page/a3356lrw9hb.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026101803",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": true,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "bo": 1,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-18 22:40:00",
+      "end_time": "2026-10-18 23:02:47",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "fjs",
+      "match_stage_desc": "附加赛阶段",
+      "cc_match_id": "KPL2026S3M3W6D3",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_48_1792334389",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3356faxvvv",
+              "video_url": "https://v.qq.com/x/page/z3356faxvvv.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102001",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10008",
+        "team_name": "深圳DYG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "DYG"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-20 18:00:00",
+      "end_time": "2026-10-20 20:41:57",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tws",
+      "match_stage_desc": "突围赛",
+      "cc_match_id": "KPL2026S3M4W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_2_1792490577",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3360qfqojw",
+              "video_url": "https://v.qq.com/x/page/d3360qfqojw.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_3_1792492829",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "j3360htxe8j",
+              "video_url": "https://v.qq.com/x/page/j3360htxe8j.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_4_1792494745",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3360oaf2n1",
+              "video_url": "https://v.qq.com/x/page/q3360oaf2n1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_5_1792496760",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y33609vtt95",
+              "video_url": "https://v.qq.com/x/page/y33609vtt95.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_6_1792498320",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3360qgjue0",
+              "video_url": "https://v.qq.com/x/page/d3360qgjue0.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102101",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10027",
+        "team_name": "成都AG超玩会",
+        "team_icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "AG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 7,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-21 18:00:00",
+      "end_time": "2026-10-21 21:20:33",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tws",
+      "match_stage_desc": "突围赛",
+      "cc_match_id": "KPL2026S3M4W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_8_1792576862",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3362l6a36u",
+              "video_url": "https://v.qq.com/x/page/e3362l6a36u.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_9_1792578957",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3362222oek",
+              "video_url": "https://v.qq.com/x/page/w3362222oek.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_10_1792581284",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3362pqgn5f",
+              "video_url": "https://v.qq.com/x/page/v3362pqgn5f.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_11_1792583644",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3362sn6rob",
+              "video_url": "https://v.qq.com/x/page/g3362sn6rob.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_12_1792585256",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3362x7rs26",
+              "video_url": "https://v.qq.com/x/page/s3362x7rs26.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_13_1792587249",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3362hvsbbb",
+              "video_url": "https://v.qq.com/x/page/v3362hvsbbb.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102201",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "camp2": {
+        "team_id": "10007",
+        "team_name": "南通Hero久竞",
+        "team_icon": "https://smhtv-pic.tga.qq.com/85b4fe06e4a722bd5435676bd9ff1384.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "Hero"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-22 18:00:00",
+      "end_time": "2026-10-22 20:02:14",
+      "match_address": "广州",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tws",
+      "match_stage_desc": "突围赛",
+      "cc_match_id": "KPL2026S3M4W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_15_1792663236",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a3364w61q1e",
+              "video_url": "https://v.qq.com/x/page/a3364w61q1e.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_16_1792665537",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t3364z8ba7x",
+              "video_url": "https://v.qq.com/x/page/t3364z8ba7x.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_17_1792667477",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c336486d7m5",
+              "video_url": "https://v.qq.com/x/page/c336486d7m5.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "1054884368_18_1792669266",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3364znuv4h",
+              "video_url": "https://v.qq.com/x/page/r3364znuv4h.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102701",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-27 18:00:00",
+      "end_time": "2026-10-27 21:12:33",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_16_1793095547",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3371wmd8gx",
+              "video_url": "https://v.qq.com/x/page/r3371wmd8gx.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_17_1793097749",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t33716sheus",
+              "video_url": "https://v.qq.com/x/page/t33716sheus.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_18_1793099524",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3371emnslp",
+              "video_url": "https://v.qq.com/x/page/i3371emnslp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_19_1793101576",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3371g41245",
+              "video_url": "https://v.qq.com/x/page/z3371g41245.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_20_1793103319",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o337136xccn",
+              "video_url": "https://v.qq.com/x/page/o337136xccn.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_21_1793105474",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y33716nk7ej",
+              "video_url": "https://v.qq.com/x/page/y33716nk7ej.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102801",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-28 18:00:00",
+      "end_time": "2026-10-28 22:12:27",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_23_1793181984",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "a3371ygm9dv",
+              "video_url": "https://v.qq.com/x/page/a3371ygm9dv.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_24_1793184826",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x33719q225f",
+              "video_url": "https://v.qq.com/x/page/x33719q225f.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_25_1793186907",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i33717r5mmy",
+              "video_url": "https://v.qq.com/x/page/i33717r5mmy.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_26_1793189115",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m33711p49x4",
+              "video_url": "https://v.qq.com/x/page/m33711p49x4.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_27_1793190940",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3371bqlluj",
+              "video_url": "https://v.qq.com/x/page/x3371bqlluj.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_28_1793192953",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3371xrlhjy",
+              "video_url": "https://v.qq.com/x/page/l3371xrlhjy.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_29_1793195479",
+          "battle_seq": 7,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c3371ycwmeh",
+              "video_url": "https://v.qq.com/x/page/c3371ycwmeh.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026102901",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "bo": 7,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-10-29 18:00:00",
+      "end_time": "2026-10-29 21:56:11",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_32_1793268272",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3371972w5i",
+              "video_url": "https://v.qq.com/x/page/z3371972w5i.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_33_1793270326",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3371gqb8r4",
+              "video_url": "https://v.qq.com/x/page/n3371gqb8r4.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_34_1793272595",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m3371h7bs6a",
+              "video_url": "https://v.qq.com/x/page/m3371h7bs6a.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_35_1793275237",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3371mel3ci",
+              "video_url": "https://v.qq.com/x/page/g3371mel3ci.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_36_1793277088",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3371apsikl",
+              "video_url": "https://v.qq.com/x/page/x3371apsikl.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_37_1793279034",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i3371w3tpqw",
+              "video_url": "https://v.qq.com/x/page/i3371w3tpqw.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_38_1793281025",
+          "battle_seq": 7,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "h337154gs6x",
+              "video_url": "https://v.qq.com/x/page/h337154gs6x.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026103001",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-30 18:00:00",
+      "end_time": "2026-10-30 21:15:20",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W4D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_41_1793354660",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o33716wnr1y",
+              "video_url": "https://v.qq.com/x/page/o33716wnr1y.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_42_1793357248",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3371djfbou",
+              "video_url": "https://v.qq.com/x/page/n3371djfbou.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_43_1793359120",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "c3371sckb5a",
+              "video_url": "https://v.qq.com/x/page/c3371sckb5a.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_45_1793361697",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33714ihlp3",
+              "video_url": "https://v.qq.com/x/page/g33714ihlp3.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_46_1793363117",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3371abcjdw",
+              "video_url": "https://v.qq.com/x/page/s3371abcjdw.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_47_1793364935",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b33718vntk0",
+              "video_url": "https://v.qq.com/x/page/b33718vntk0.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026103101",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10028",
+        "team_name": "长沙TES.A",
+        "team_icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+        "is_win": false,
+        "score": 1,
+        "rank": 0,
+        "team_abbreviation": "TES.A"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-10-31 18:00:00",
+      "end_time": "2026-10-31 20:52:51",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W5D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_50_1793441243",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "m3371sh1rx9",
+              "video_url": "https://v.qq.com/x/page/m3371sh1rx9.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_51_1793443755",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "j3371fl6z4d",
+              "video_url": "https://v.qq.com/x/page/j3371fl6z4d.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_52_1793445903",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3371ufnkqd",
+              "video_url": "https://v.qq.com/x/page/s3371ufnkqd.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_53_1793448124",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o3371tz9e9e",
+              "video_url": "https://v.qq.com/x/page/o3371tz9e9e.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_54_1793449622",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e33715zfubj",
+              "video_url": "https://v.qq.com/x/page/e33715zfubj.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110101",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10005",
+        "team_name": "KSG",
+        "team_icon": "https://smobatv-pic.tga.qq.com/e7f3ca48aa29a89c5cf7e04d7f83534f.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "KSG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 7,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-11-01 18:00:00",
+      "end_time": "2026-11-01 21:50:42",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M5W6D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_57_1793527423",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3372qbxahl",
+              "video_url": "https://v.qq.com/x/page/n3372qbxahl.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_58_1793529836",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "i33722rabwh",
+              "video_url": "https://v.qq.com/x/page/i33722rabwh.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_59_1793532243",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3372ikmpa6",
+              "video_url": "https://v.qq.com/x/page/q3372ikmpa6.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_60_1793534213",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3372smfk1u",
+              "video_url": "https://v.qq.com/x/page/e3372smfk1u.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_61_1793535959",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "h3372t6xc1n",
+              "video_url": "https://v.qq.com/x/page/h3372t6xc1n.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_62_1793537710",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3372g955vj",
+              "video_url": "https://v.qq.com/x/page/r3372g955vj.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_63_1793539903",
+          "battle_seq": 7,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3372ggbfnq",
+              "video_url": "https://v.qq.com/x/page/q3372ggbfnq.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110201",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-02 18:00:00",
+      "end_time": "2026-11-02 20:10:29",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_66_1793613916",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3372ie9y08",
+              "video_url": "https://v.qq.com/x/page/l3372ie9y08.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_67_1793615953",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k33728xiwkx",
+              "video_url": "https://v.qq.com/x/page/k33728xiwkx.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_68_1793617914",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3372y28muk",
+              "video_url": "https://v.qq.com/x/page/g3372y28muk.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_69_1793619842",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "t33723ckjbh",
+              "video_url": "https://v.qq.com/x/page/t33723ckjbh.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110301",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-03 18:00:00",
+      "end_time": "2026-11-03 21:24:04",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W2D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_73_1793700299",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3372r9cxk3",
+              "video_url": "https://v.qq.com/x/page/v3372r9cxk3.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_74_1793702639",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b3372qbgkmi",
+              "video_url": "https://v.qq.com/x/page/b3372qbgkmi.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_75_1793704663",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3372rw59z1",
+              "video_url": "https://v.qq.com/x/page/n3372rw59z1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_76_1793706827",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "e3372tsyewx",
+              "video_url": "https://v.qq.com/x/page/e3372tsyewx.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_77_1793708554",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q3372mjnwro",
+              "video_url": "https://v.qq.com/x/page/q3372mjnwro.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_78_1793710940",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "y3372blsij7",
+              "video_url": "https://v.qq.com/x/page/y3372blsij7.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110401",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10001",
+        "team_name": "重庆狼队",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "狼队"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-04 18:00:00",
+      "end_time": "2026-11-04 21:24:43",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W3D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_82_1793786877",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f3372i0rxr8",
+              "video_url": "https://v.qq.com/x/page/f3372i0rxr8.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_83_1793788803",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v3372b8lare",
+              "video_url": "https://v.qq.com/x/page/v3372b8lare.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_84_1793791077",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3372bozd5u",
+              "video_url": "https://v.qq.com/x/page/w3372bozd5u.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_85_1793793603",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n337227y2sn",
+              "video_url": "https://v.qq.com/x/page/n337227y2sn.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_86_1793795537",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3372itwgqc",
+              "video_url": "https://v.qq.com/x/page/z3372itwgqc.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_87_1793797336",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "h3372z4yyod",
+              "video_url": "https://v.qq.com/x/page/h3372z4yyod.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110501",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "camp2": {
+        "team_id": "10002",
+        "team_name": "上海EDG.M",
+        "team_icon": "https://smhtv-pic.tga.qq.com/7209fb2509e991052852dd872981c8f3.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "EDG.M"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-05 18:00:00",
+      "end_time": "2026-11-05 21:37:42",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W4D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_90_1793873109",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g3372hh1e88",
+              "video_url": "https://v.qq.com/x/page/g3372hh1e88.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_91_1793875287",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3372yt4pm1",
+              "video_url": "https://v.qq.com/x/page/w3372yt4pm1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_92_1793877150",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "u3372cqo7ll",
+              "video_url": "https://v.qq.com/x/page/u3372cqo7ll.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_93_1793879085",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "v33729kudhm",
+              "video_url": "https://v.qq.com/x/page/v33729kudhm.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_94_1793880976",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s3372rpy5bp",
+              "video_url": "https://v.qq.com/x/page/s3372rpy5bp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_95_1793882985",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "o33725l3c4s",
+              "video_url": "https://v.qq.com/x/page/o33725l3c4s.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_96_1793884777",
+          "battle_seq": 7,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "b3372je93yg",
+              "video_url": "https://v.qq.com/x/page/b3372je93yg.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110601",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": false,
+        "score": 2,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-06 18:00:00",
+      "end_time": "2026-11-06 21:09:10",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W5D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_99_1793959588",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "x3373maifo1",
+              "video_url": "https://v.qq.com/x/page/x3373maifo1.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_100_1793961764",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "w3373e2cwiy",
+              "video_url": "https://v.qq.com/x/page/w3373e2cwiy.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_101_1793963714",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "d3373gvheaz",
+              "video_url": "https://v.qq.com/x/page/d3373gvheaz.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_102_1793965752",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l33735vckbk",
+              "video_url": "https://v.qq.com/x/page/l33735vckbk.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_103_1793967373",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z3373vzotah",
+              "video_url": "https://v.qq.com/x/page/z3373vzotah.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_104_1793969231",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "s33734cnfwj",
+              "video_url": "https://v.qq.com/x/page/s33734cnfwj.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110701",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10031",
+        "team_name": "杭州LGD.NBW",
+        "team_icon": "https://smhtv-pic.tga.qq.com/a29bcb1a579369888cc9a87637274822.png",
+        "is_win": false,
+        "score": 0,
+        "rank": 0,
+        "team_abbreviation": "LGD"
+      },
+      "bo": 7,
+      "win_camp": 1,
+      "status": 2,
+      "start_time": "2026-11-07 18:00:00",
+      "end_time": "2026-11-07 20:12:44",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W6D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_107_1794045995",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3373bqtgjp",
+              "video_url": "https://v.qq.com/x/page/n3373bqtgjp.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_108_1794048257",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "l3373794d7j",
+              "video_url": "https://v.qq.com/x/page/l3373794d7j.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_109_1794050091",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "k3373o7x3pm",
+              "video_url": "https://v.qq.com/x/page/k3373o7x3pm.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_110_1794051866",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3373xrn93f",
+              "video_url": "https://v.qq.com/x/page/n3373xrn93f.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026110801",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10017",
+        "team_name": "广州TTG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/0a05fdfba20fa3823db5c8c44fae6abe.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "TTG"
+      },
+      "camp2": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "bo": 7,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-11-08 18:00:00",
+      "end_time": "2026-11-08 21:33:40",
+      "match_address": "长沙",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "tts",
+      "match_stage_desc": "淘汰赛",
+      "cc_match_id": "KPL2026S3M6W7D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "48251408_114_1794132383",
+          "battle_seq": 1,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "r3373rwmse8",
+              "video_url": "https://v.qq.com/x/page/r3373rwmse8.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_115_1794134728",
+          "battle_seq": 2,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "q33730tttrh",
+              "video_url": "https://v.qq.com/x/page/q33730tttrh.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_116_1794136512",
+          "battle_seq": 3,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "f3373h64zua",
+              "video_url": "https://v.qq.com/x/page/f3373h64zua.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_117_1794138341",
+          "battle_seq": 4,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "g33730sqft4",
+              "video_url": "https://v.qq.com/x/page/g33730sqft4.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_118_1794140190",
+          "battle_seq": 5,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "z33730wnjnn",
+              "video_url": "https://v.qq.com/x/page/z33730wnjnn.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_119_1794141996",
+          "battle_seq": 6,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "u3373hzh9uq",
+              "video_url": "https://v.qq.com/x/page/u3373hzh9uq.html"
+            }
+          ]
+        },
+        {
+          "battle_id": "48251408_120_1794143879",
+          "battle_seq": 7,
+          "video_list": [
+            {
+              "video_channel": "tencent_video",
+              "video_id": "n3373cfwpci",
+              "video_url": "https://v.qq.com/x/page/n3373cfwpci.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "match_id": "2026111401",
+      "league_id": "20260004",
+      "camp1": {
+        "team_id": "10020",
+        "team_name": "北京JDG",
+        "team_icon": "https://smhtv-pic.tga.qq.com/bc18df69dd91643409c09a3503737cb3.png",
+        "is_win": false,
+        "score": 3,
+        "rank": 0,
+        "team_abbreviation": "JDG"
+      },
+      "camp2": {
+        "team_id": "10003",
+        "team_name": "北京WB",
+        "team_icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+        "is_win": true,
+        "score": 4,
+        "rank": 0,
+        "team_abbreviation": "WB"
+      },
+      "bo": 7,
+      "win_camp": 2,
+      "status": 2,
+      "start_time": "2026-11-14 17:30:00",
+      "end_time": "2026-11-14 22:10:11",
+      "match_address": "成都",
+      "match_desc": "",
+      "match_stage_seq": 0,
+      "match_stage_name": "zjs",
+      "match_stage_desc": "总决赛",
+      "cc_match_id": "KPL2026S3M7W1D1",
+      "match_battle_video_list": [
+        {
+          "battle_id": "1054884368_22_1794649999",
+          "battle_seq": 1,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_23_1794652125",
+          "battle_seq": 2,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_24_1794654181",
+          "battle_seq": 3,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_25_1794657957",
+          "battle_seq": 4,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_26_1794659898",
+          "battle_seq": 5,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_27_1794661838",
+          "battle_seq": 6,
+          "video_list": []
+        },
+        {
+          "battle_id": "1054884368_28_1794664107",
+          "battle_seq": 7,
+          "video_list": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "configuration": {
+    "version": "player-public-history-v8.6-r2",
+    "source_directory": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt",
+    "first_date": "2022-01-01",
+    "data_through": "2026-09-12",
+    "source_leagues": [
+      "20220001",
+      "20220002",
+      "20230001",
+      "20230002",
+      "20240001",
+      "20240002",
+      "20240003",
+      "20240004",
+      "20250001",
+      "20250002",
+      "20250003",
+      "20250004",
+      "20260001",
+      "20260002",
+      "20260003"
+    ],
+    "long_half_life_days": 365,
+    "recent_half_life_days": 45,
+    "long_prior_games": 20,
+    "recent_prior_games": 10,
+    "identity_policy": "same historical team_id plus normalized nickname; never merge cross-team names without verified dated links",
+    "role_policy": "Preserve player-hero observations when camp role labels conflict; mark role unknown. Long-term usage pools all roles; recent role-specific usage uses only complete one-player-per-role camps.",
+    "verified_player_links": [],
+    "time_policy": "date strictly earlier than prediction date; same-day games excluded; identity aliases also derived only from earlier observations",
+    "prediction_policy": "Replace only player usage-rate/sample-size features. Keep current-version stage, team, relationship statistics, legal actions and trained ranking weights unchanged.",
+    "notice": "Public competitive usage is an experience proxy, not measured private-scrim proficiency. Old 8-ban games contribute player usage only, never current BP-order labels."
+  },
+  "sources": [
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_players.csv",
+      "sha256": "fb1ad81e776896dff0cb58fc6320006f45cf0749b482d50d4436d07b4b54925d"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_matches.csv",
+      "sha256": "70fb7b43423f69bdb2d6589bc427812e755751b975311c100a0239067e6512fe"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220001_battles.csv",
+      "sha256": "74e2298569b70b06b89546aece4b2d0c59422df0496262fe815059bd2a5eb231"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_players.csv",
+      "sha256": "a919ddbbf2e6ef5d04673b4b8441f3d93b693d10a900ef594ab3c9b660a099e3"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_matches.csv",
+      "sha256": "e77cd4a8a5a13bcc5856d2b3cb4add0ee37c058c60344a3bbbddde1ba552bd61"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2022_20220002_battles.csv",
+      "sha256": "0b913ada69fcf260ad252b8f6a066a3d14c45d800ea00719f78ebd9e69c8f9f7"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_players.csv",
+      "sha256": "b65071636765fc9619c51f490852d6c3c15e35b02b292cd26c9a6870d8ad226b"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_matches.csv",
+      "sha256": "426195909251db50ab70dfaf3e99a3515ee407d666beada8a5f3b5e337ad5d56"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230001_battles.csv",
+      "sha256": "9494b4ad08db8f76b3da50046168a3153d5e73b01a8c267fd454d43ebe4d49b8"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_players.csv",
+      "sha256": "28cea9fe1e8c9bb765f1736e68b2bd41596cc477a03a341212f12b822ee0bee3"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_matches.csv",
+      "sha256": "f7263edc96ced88dd76196e8a9bc0cc73c66e35dbc1e1dfc298958b1a2444be0"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2023_20230002_battles.csv",
+      "sha256": "44f0cdaf463f23592433cb1434f34e7cda4c07c984b1804e867b2444fae5a405"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_players.csv",
+      "sha256": "207a041d2390dbc165bf0b20c65e4e66c98a1b0f64c2ceb554c5be4732821d27"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_matches.csv",
+      "sha256": "c18f3802e0c9fe565d0703bbfea475aa4effc5e93c68db118d9c89612e884fd4"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240001_battles.csv",
+      "sha256": "b360dcfc778dadf28bdd4e8ff0dc095b8485813fbcd8fa237d0817ca28d24d13"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_players.csv",
+      "sha256": "21e9df74dd9bd8ed32b0b6afa29b385464a0452d58281c2ff21da72d93c128b2"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_matches.csv",
+      "sha256": "a01a2c7db579c2e4bb789bc683842e9b20f774e38759dfa0a9cbb23858fc014b"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240002_battles.csv",
+      "sha256": "55ee7b74668e186b076d428a64b3d4acb26e51741863bc93cc3491bd090bb892"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_players.csv",
+      "sha256": "5f9f6c60713893947e523967b8380adfb2cef5f3c9a852aeb619c1b0c9e622c1"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_matches.csv",
+      "sha256": "911cd39874d1b5d01ba05e1890ed10db10aa829bf7b9db95125cc2b7789ede7c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240003_battles.csv",
+      "sha256": "28b2bbff6c0de5b4d240b64d4b192dc0364bd21bb6bce42d4699945f6d7b91fd"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_players.csv",
+      "sha256": "133a66306ecce2b8475422c24ba3ac1b45c6c4378da11005c4e624eb34e5e18c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_matches.csv",
+      "sha256": "c0c1a540e5d751258fa7d7edff43b07a4afb7d35a34a76c831bd00194ce6eedf"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2024_20240004_battles.csv",
+      "sha256": "829a888804075e89c601583e77929aa0ecfcd10a0918fdb2d496573e64505c05"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_players.csv",
+      "sha256": "544dcb7fda4c6f3d0bd357b1886233eca51c20c459f44b1f8f668742a82ad158"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_matches.csv",
+      "sha256": "d73b581073e874051b3d801ae68de0cb17419e6c2d75cde9cdd86c3b375adaa5"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250001_battles.csv",
+      "sha256": "b13f5b0c139f7e37c238a59bfdcf6f16d6100d5b84736ce4dfbb16838e13d331"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_players.csv",
+      "sha256": "9e97d979cb51db769a11d626bafa0548e13ae21d41f9343ff5244e86ea290402"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_matches.csv",
+      "sha256": "868c7e372ea201d76608758bca446ffd6fc4603f1c9ee6850a4d9832a2805e90"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250002_battles.csv",
+      "sha256": "da946fb1bb05ef6c3ac2004df116ae381d941b9f24f0ba08555b94f1f946c3b1"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_players.csv",
+      "sha256": "a4b338157040cd22dad7c9624b5978673d93a74f7a1745698b866ff0757fa776"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_matches.csv",
+      "sha256": "872110b3797e646cd515faba209c9a5e8de6ba1404a654cfa21c7512588ce25c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250003_battles.csv",
+      "sha256": "dfb7c541b61b2f4a2ee0cadc335a8e400e70b3a0d4f02a39fcf8e614f679c567"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_players.csv",
+      "sha256": "27f3b40242ad3f76f8d22d70076b8d5caffdb34b3eaf27524dedba791565a66d"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_matches.csv",
+      "sha256": "b0bf89b25bb07b4c175e4a2fa5557dd11424b7027f59a35a526143abf7bcd842"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2025_20250004_battles.csv",
+      "sha256": "f844d6b294aae9f604c33bfdc23ae925c6afc18226c46e2b417fa49f58e068e4"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_players.csv",
+      "sha256": "a1b3270491f931d4bb1d71f8baa501399cfcf3cf5773ff55b3553afd89660f75"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_matches.csv",
+      "sha256": "bbe11a9d338061b818348d51402ff8da2dd286647756d19eca74f246d4e9595c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260001_battles.csv",
+      "sha256": "575cbc8a71f183bc27b446184009607f86fc557900fa360ccb9bf9ce9d2256c8"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_players.csv",
+      "sha256": "ddf5c97806a8d9b14bacabc67e4d77aacf96770c117ea5b0f40f4bda78538629"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_matches.csv",
+      "sha256": "e1aad356763b7df23825804ae535885de1bbf4b69c0bd12e4c13475fd22e01ee"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260002_battles.csv",
+      "sha256": "cded03dd3a22f42ba88807aa90f974f677ba2fa6a59734dcbb84a00c495f9cfd"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_players.csv",
+      "sha256": "d3fb4ee364072b31852f4748944b9e62a7d586650cae3627de317b9ee00afd0e"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_matches.csv",
+      "sha256": "453ff14a0b599f8d70e60ec22a34a7126188bf5c88bbb10eb4763bb626abb4d0"
+    },
+    {
+      "path": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt/official_2026_20260003_battles.csv",
+      "sha256": "67a0545871d5be15f88f3a2d3140b8a90a1a7ee009f4392a6ab3d975a7e1aa78"
+    }
+  ],
+  "observations": {
+    "path": "outputs/player-history-v8_6_r2/observations.jsonl",
+    "sha256": "54bc11d9c64a41d18167af326b9f8ee170feea0d54f555d89b14935a4994178b"
+  },
+  "builder": {
+    "path": "scripts/build_player_history_v8_6.py",
+    "sha256": "992eb2ac2ecde3913774942bff693a8c71990db30583ed030212bdb994efe895"
+  },
+  "implementation": {
+    "path": "outputs/kpl-bp-system/src/kpl_bp/player_history_v8_6.py",
+    "sha256": "f3a9ad1de8a61aa9c61deeb1b061e2616d3262ee38cbc15d752dabd0a3f5edf9"
+  },
+  "fingerprint": "0cdee551f52c659fc6100eb2bff2fb52518f9fe14fc1f0fe66ee625d8f193edb"
+}

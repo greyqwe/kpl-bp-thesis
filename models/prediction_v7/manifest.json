@@ -1,0 +1,82 @@
+{
+  "version": "joint-temporal-ranking-v7",
+  "variant": "M4",
+  "models": {
+    "ban": [
+      "models/prediction_v7/ban.cbm"
+    ],
+    "single": [
+      "models/prediction_v7/single.cbm"
+    ],
+    "double": [
+      "models/prediction_v7/double.cbm"
+    ]
+  },
+  "games": "models/prediction_v7/history.json",
+  "implementation": [
+    {
+      "path": "config/prediction_protocol_v7.json",
+      "sha256": "b7767f87e9a4e8ebf4f76ccd4347b76c42ced6c71fd27184537dc3cf5f7b5df4"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/experiment_v7.py",
+      "sha256": "db72675c249beb026f7278fabe79177b8a25db7dcfc3819151703d4a1b30383c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/dataset_v7.py",
+      "sha256": "c7dec6959a69093cbc3bf00b6a2d63fbc8b941b2f9c5bca5b7a84219af8bc88c"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/candidates_v7.py",
+      "sha256": "91bfd34188974a640fb69189f5bd35e1b3caa18d21acaa3d16e432c148d89197"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/features_v7.py",
+      "sha256": "18921fc0b99cad2704054e9d8b2155cf4d205f69b12ef4a8dc60367108b2e3f9"
+    },
+    {
+      "path": "outputs/kpl-bp-system/src/kpl_bp/prediction_v7.py",
+      "sha256": "14e967920e08ff885ad11125c341449df3b5eac9e9175c3dddd2a228d4c8b281"
+    }
+  ],
+  "files": [
+    {
+      "path": "models/prediction_v7/ban.cbm",
+      "sha256": "5acec189ebf4d3316364fd88cf227d161f576fd595c7aeb21d4d808f8f3b9dd5"
+    },
+    {
+      "path": "models/prediction_v7/single.cbm",
+      "sha256": "c95980e4ea1606453230c31b1d0331e779b9cc2f5d934be0fdee98b71ade5cba"
+    },
+    {
+      "path": "models/prediction_v7/double.cbm",
+      "sha256": "12944e887738a73d229f8ff67c3d98f97803ca8ebb64d7c56f47204da786f3e0"
+    },
+    {
+      "path": "models/prediction_v7/history.json",
+      "sha256": "6986e2bb1a82336ca2cd6c9eb8c0064b005415b17abcdcb611e32afd40ed77d7"
+    }
+  ],
+  "catalogFingerprint": "34975e11d6759e09a4fd8900c689f47fda25a489d459641e25450f18a07e2e34",
+  "trainGames": 439,
+  "trainThrough": "2026-09-12",
+  "params": {
+    "depth": 4,
+    "l2": 3
+  },
+  "iterations": {
+    "ban": 80,
+    "single": 61,
+    "double": 23
+  },
+  "seed": 20261020,
+  "experimental": true,
+  "freshValidation": false,
+  "developmentRun": "outputs/bp-prediction-v7-development",
+  "dependencies": {
+    "catboost": "1.2.10",
+    "numpy": "1.26.4"
+  },
+  "ruleStatus": "Observed 20-action/17-group order, not independently verified complete KPL rules",
+  "fingerprint": "7bb8d97025d1158b4fea50b2139b2542d32de7d0e74bec452bdf0323b98b6cab"
+}

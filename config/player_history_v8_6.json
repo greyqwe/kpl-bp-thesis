@@ -1,0 +1,17 @@
+{
+  "version": "player-public-history-v8.6-r2",
+  "source_directory": "outputs/kpl-bp-system/data/normalized_fixed16_rebuilt",
+  "first_date": "2022-01-01",
+  "data_through": "2026-09-12",
+  "source_leagues": ["20220001", "20220002", "20230001", "20230002", "20240001", "20240002", "20240003", "20240004", "20250001", "20250002", "20250003", "20250004", "20260001", "20260002", "20260003"],
+  "long_half_life_days": 365,
+  "recent_half_life_days": 45,
+  "long_prior_games": 20,
+  "recent_prior_games": 10,
+  "identity_policy": "same historical team_id plus normalized nickname; never merge cross-team names without verified dated links",
+  "role_policy": "Preserve player-hero observations when camp role labels conflict; mark role unknown. Long-term usage pools all roles; recent role-specific usage uses only complete one-player-per-role camps.",
+  "verified_player_links": [],
+  "time_policy": "date strictly earlier than prediction date; same-day games excluded; identity aliases also derived only from earlier observations",
+  "prediction_policy": "Replace only player usage-rate/sample-size features. Keep current-version stage, team, relationship statistics, legal actions and trained ranking weights unchanged.",
+  "notice": "Public competitive usage is an experience proxy, not measured private-scrim proficiency. Old 8-ban games contribute player usage only, never current BP-order labels."
+}

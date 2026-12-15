@@ -1,0 +1,46 @@
+{
+  "version": "hero-identities-2026-10-19",
+  "checkedOn": "2026-10-19",
+  "officialSource": "https://pvp.qq.com/web201605/js/herolist.json",
+  "expectedEntries": 133,
+  "additions": [
+    {
+      "name": "王维",
+      "bpId": 138,
+      "roles": ["中路"],
+      "releaseDate": "2026-09-23",
+      "portrait": "assets/heroes/138.jpg",
+      "source": "https://apps.apple.com/cn/app/id989673964?platform=ipad",
+      "competitionEligibility": "unverified"
+    }
+  ],
+  "families": [
+    {
+      "id": "yuanliu",
+      "label": "元流之子",
+      "members": ["元流之子(坦克)", "元流之子(法师)", "元流之子(射手)", "元流之子(辅助)", "元流之子(刺客)"],
+      "note": "同一角色的五职业，BP ID独立。赛事跨局是否共享使用次数未核验，不自动连锁禁用。"
+    },
+    {
+      "id": "wukong",
+      "label": "孙悟空及命格",
+      "members": ["孙悟空", "心魔六耳"],
+      "source": "https://apps.apple.com/cn/app/id989673964?platform=vision",
+      "note": "腾讯发布说明支持分别禁用、选取及同局共存；角色分组不合并BP ID。"
+    }
+  ],
+  "policies": {
+    "legacy": {
+      "label": "沿用旧版职业ID规则",
+      "sameTeamYuanliuLimit": null,
+      "note": "兼容原系列赛存档；只按独立职业ID去重。"
+    },
+    "same_team_one": {
+      "label": "元流同队每局限一位（本地规则）",
+      "sameTeamYuanliuLimit": 1,
+      "note": "职业独立禁用；跨局沿用按职业ID限制。不是已核验的完整KPL特殊规则。"
+    }
+  },
+  "defaultNewSeriesPolicy": "same_team_one",
+  "limitations": "目录已对齐官方133条；不等于133条全部获准参加当前赛事。王维暂无本地比赛样本，当前赛事资格未核验。"
+}
